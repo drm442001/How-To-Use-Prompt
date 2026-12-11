@@ -2450,6 +2450,45 @@ transition:.4s ease;
   line-height:1.7;
 }
 
+/* ===== FAQ SECTION ===== */
+.faq-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:20px;
+  margin-top:30px;
+}
+.faq-item{
+  background:#161616;
+  border-radius:18px;
+  border:1px solid rgba(255,255,255,.08);
+  padding:24px;
+  transition:transform .3s,box-shadow .3s;
+}
+.faq-item:hover{
+  transform:translateY(-4px);
+  box-shadow:0 12px 32px rgba(0,234,255,.10);
+}
+.faq-item h3{
+  margin-bottom:10px;
+  color:#00EAFF;
+  font-size:16px;
+  line-height:1.5;
+}
+.faq-item p{
+  font-size:14px;
+  color:#d4d4d4;
+  line-height:1.7;
+}
+.faq-item .faq-tag{
+  display:inline-block;
+  background:rgba(0,234,255,.1);
+  color:#00EAFF;
+  font-size:11px;
+  padding:2px 10px;
+  border-radius:20px;
+  margin-bottom:10px;
+}
+
 </style>
 
 <!--========================================================
@@ -7703,5 +7742,84 @@ Professional filmmaking camera movement encyclopedia for AI Video.
 
 </div>
 
+</section>
+
+<section class="mgs-section" id="faq">
+  <div class="mgs-heading">
+    <span class="heading-badge">FAQ CENTER</span>
+    <h2 class="section-title">❓ How To Use Prompts – FAQ</h2>
+    <p class="section-sub">
+      नवीन users नी विचारलेले सर्वात common questions आणि त्यांची 
+      simple, practical उत्तरे इथे मिळतील.
+    </p>
+  </div>
+
+  <div class="faq-grid">
+    <div class="faq-item">
+      <span class="faq-tag">BASICS</span>
+      <h3>1. Prompt कोणत्या language मध्ये लिहायचा?</h3>
+      <p>AI image tools (Midjourney, Leonardo, ChatGPT) साठी English prompt 
+      जास्त stable results देतो. पण तुम्ही subject, names, Marathi words 
+      mix करू शकता. उदा. "Indian bride in traditional Maharashtrian saree".</p>
+    </div>
+
+    <div class="faq-item">
+      <span class="faq-tag">USAGE</span>
+      <h3>2. Blog वरचा prompt directly copy केला तर चालेल का?</h3>
+      <p>हो! Ready prompts directly copy करा, negative prompt सुद्धा copy करा. 
+      फक्त lighting, style, subject variables तुमच्या project नुसार बदला. 
+      बाकी format तसाच ठेवा – result professional येईल.</p>
+    </div>
+
+    <div class="faq-item">
+      <span class="faq-tag">CAMERA</span>
+      <h3>3. Prompt मध्ये camera details का important आहेत?</h3>
+      <p>Camera angle, shot size आणि lens type मुळे AI ला composition 
+      आणि perspective समजतो. "85mm portrait lens, shallow depth of field" 
+      असं लिहिलं की cinematic professional output येतो.</p>
+    </div>
+
+    <div class="faq-item">
+      <span class="faq-tag">MARATHI</span>
+      <h3>4. Marathi wedding card साठी prompt कसा लिहायचा?</h3>
+      <p>Design English मध्ये describe करा (colors, layout, border style) 
+      आणि Marathi text quote मध्ये टाका. उदा: "Traditional Maharashtrian 
+      wedding invitation, Marathi text: 'श्री गणेशाय नमः', gold border".</p>
+    </div>
+
+    <div class="faq-item">
+      <span class="faq-tag">TOOLS</span>
+      <h3>5. कोणता AI tool beginners साठी best आहे?</h3>
+      <p>Beginners साठी ChatGPT Image Generator सर्वात सोपा आहे – 
+      simple Marathi/English description टाकली तरी चांगला result येतो. 
+      Advanced साठी Leonardo AI (free) किंवा Midjourney वापरा.</p>
+    </div>
+
+    <div class="faq-item">
+      <span class="faq-tag">NEGATIVE</span>
+      <h3>6. Negative Prompt म्हणजे काय आणि का वापरायचा?</h3>
+      <p>AI ला "हे नको" सांगायला Negative Prompt वापरतात. उदा: 
+      "blurry, low quality, extra fingers, watermark, text" असे negative 
+      prompts दिले की output clean आणि realistic येतो.</p>
+    </div>
+
+    <div class="faq-item">
+      <span class="faq-tag">VIDEO AI</span>
+      <h3>7. Video AI prompt image prompt पेक्षा वेगळा कसा आहे?</h3>
+      <p>Video prompt मध्ये motion describe करावा लागतो: camera movement 
+      (dolly in, pan left), subject action (walking, smiling), duration, 
+      आणि transition style. उदा: "Slow dolly-in shot, bride walking, 
+      golden hour lighting, 6 seconds".</p>
+    </div>
+
+    <div class="faq-item">
+      <span class="faq-tag">QUALITY</span>
+      <h3>8. High quality result साठी prompt मध्ये काय असावं?</h3>
+      <p>Subject + Camera + Lighting + Style + Quality tags + Negative Prompt 
+      या 6 elements असल्यास output professional येतो. Quality tags उदा: 
+      "8K, RAW photo, ultra realistic, award winning photography, 
+      sharp focus, professional color grading".</p>
+    </div>
+  </div>
 </section>
 
