@@ -3284,28 +3284,6 @@ document.getElementById(btn.dataset.tool).classList.add("active");
 });
 
 /*==========================================
-COPY PROMPT BUTTON
-==========================================*/
-
-document.querySelectorAll(".copy-btn").forEach(btn=>{
-
-btn.onclick=()=>{
-
-const text=document.getElementById(btn.dataset.copy).value;
-
-navigator.clipboard.writeText(text);
-
-const old=btn.innerHTML;
-
-btn.innerHTML="✅ Copied";
-
-setTimeout(()=>btn.innerHTML=old,1800);
-
-};
-
-});
-
-/*==========================================
 EXPAND PROMPT
 ==========================================*/
 
@@ -4239,32 +4217,6 @@ card.style.display="none";
 
 </section>
 
-<script>
-
-/* ===== COPY PROMPT BUTTON ===== */
-
-document.querySelectorAll(".copy-btn").forEach(btn=>{
-
-btn.addEventListener("click",()=>{
-
-const text=document.getElementById(btn.dataset.copy).value;
-
-navigator.clipboard.writeText(text);
-
-const old=btn.innerHTML;
-
-btn.innerHTML="✅ Copied";
-
-setTimeout(()=>{
-btn.innerHTML=old;
-},1500);
-
-});
-
-});
-
-</script>
-
 <!-- =========================================================
  MGS AI ACADEMY — CAMERA MOTION MASTERCLASS
  MODULE 02 — PART 3
@@ -4718,34 +4670,6 @@ Cyberpunk neon lighting portrait, blue pink glow, cinematic night photography, f
   </div>
 
 </section>
-
-<script>
-
-/* ==========================================
- MGS COPY PROMPT SYSTEM
-========================================== */
-
-document.querySelectorAll(".copy-btn").forEach(button=>{
-
-button.addEventListener("click",()=>{
-
-const text=document.getElementById(button.dataset.copy).value;
-
-navigator.clipboard.writeText(text);
-
-const oldText=button.innerHTML;
-
-button.innerHTML="✅ Prompt Copied";
-
-setTimeout(()=>{
-button.innerHTML=oldText;
-},1800);
-
-});
-
-});
-
-</script>
 
 <!-- =========================================================
  MGS AI ACADEMY — COMPOSITION MASTERCLASS
@@ -7822,4 +7746,32 @@ Professional filmmaking camera movement encyclopedia for AI Video.
     </div>
   </div>
 </section>
+
+<script>
+
+/* ==========================================
+ MGS COPY PROMPT SYSTEM
+========================================== */
+
+document.querySelectorAll(".copy-btn").forEach(button=>{
+
+button.addEventListener("click",()=>{
+
+const text=document.getElementById(button.dataset.copy).value;
+
+navigator.clipboard.writeText(text);
+
+const oldText=button.innerHTML;
+
+button.innerHTML="✅ Prompt Copied";
+
+setTimeout(()=>{
+button.innerHTML=oldText;
+},1800);
+
+});
+
+});
+
+</script>
 
