@@ -1,0 +1,7611 @@
+<!-- ==========================================================
+ MGS AI ACADEMY v1.0 ENTERPRISE EDITION
+ MODULE 01 — PART 1 (FOUNDATION + HERO)
+ Motion Graphics Studio
+ Compatible : Blogger XML v3.0 + Universal Card v2.1
+ Theme : Dark Glassmorphism
+=========================================================== -->
+
+<style>
+
+/*==================================================
+MGS AI ACADEMY — ROOT VARIABLES
+==================================================*/
+
+:root{
+
+--mgs-bg:#0a0a0a;
+--mgs-card:#161616;
+--mgs-card2:#1d1d1d;
+--mgs-border:#2a2a2a;
+
+--mgs-cyan:#00eaff;
+--mgs-purple:#8b5cf6;
+--mgs-pink:#ff2fb5;
+--mgs-green:#22c55e;
+--mgs-orange:#ff9d00;
+
+--mgs-text:#ffffff;
+--mgs-secondary:#aaaaaa;
+
+--radius:22px;
+--shadow:0 20px 45px rgba(0,234,255,.12);
+
+}
+
+/*==================================================
+RESET
+==================================================*/
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:var(--mgs-bg);
+color:var(--mgs-text);
+font-family:'Segoe UI',Roboto,sans-serif;
+line-height:1.8;
+}
+
+/*==================================================
+ACADEMY WRAPPER
+==================================================*/
+
+.mgs-academy{
+max-width:1280px;
+margin:auto;
+padding:20px;
+}
+
+/*==================================================
+SCROLL PROGRESS BAR
+==================================================*/
+
+#mgs-progress{
+position:fixed;
+top:0;
+left:0;
+height:4px;
+width:0%;
+background:linear-gradient(90deg,#00EAFF,#8B5CF6,#FF2FB5);
+z-index:99999;
+box-shadow:0 0 15px #00EAFF;
+transition:.15s linear;
+}
+
+/*==================================================
+HERO SECTION
+==================================================*/
+
+.mgs-hero{
+
+position:relative;
+overflow:hidden;
+
+padding:80px 40px;
+
+border-radius:30px;
+
+background:
+linear-gradient(135deg,#07181d,#10101b,#181028);
+
+border:1px solid rgba(0,234,255,.15);
+
+box-shadow:var(--shadow);
+
+margin-top:20px;
+margin-bottom:40px;
+
+}
+
+/* animated glow */
+
+.mgs-hero::before{
+
+content:'';
+
+position:absolute;
+width:500px;
+height:500px;
+
+background:radial-gradient(circle,#00EAFF33,transparent 70%);
+
+top:-150px;
+left:-120px;
+
+filter:blur(20px);
+
+animation:mgsGlow1 8s linear infinite alternate;
+
+}
+
+.mgs-hero::after{
+
+content:'';
+
+position:absolute;
+width:420px;
+height:420px;
+
+background:radial-gradient(circle,#8b5cf633,transparent 70%);
+
+right:-120px;
+bottom:-140px;
+
+filter:blur(25px);
+
+animation:mgsGlow2 8s linear infinite alternate;
+
+}
+
+@keyframes mgsGlow1{
+
+from{transform:translateX(-20px);}
+to{transform:translateX(60px);}
+
+}
+
+@keyframes mgsGlow2{
+
+from{transform:translateY(-20px);}
+to{transform:translateY(60px);}
+
+}
+
+/*==================================================
+BADGE
+==================================================*/
+
+.mgs-badge{
+
+display:inline-flex;
+align-items:center;
+gap:8px;
+
+padding:8px 18px;
+
+border-radius:50px;
+
+background:rgba(0,234,255,.12);
+
+border:1px solid rgba(0,234,255,.4);
+
+color:#00EAFF;
+
+font-weight:700;
+font-size:14px;
+
+margin-bottom:25px;
+
+backdrop-filter:blur(15px);
+
+}
+
+/*==================================================
+TITLE
+==================================================*/
+
+.mgs-title{
+
+font-size:48px;
+font-weight:800;
+
+line-height:1.15;
+
+margin-bottom:18px;
+
+background:linear-gradient(90deg,#ffffff,#00EAFF,#8B5CF6);
+
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+
+}
+
+.mgs-subtitle{
+
+font-size:19px;
+color:#d8d8d8;
+
+max-width:760px;
+
+margin-bottom:35px;
+
+}
+
+/*==================================================
+BUTTONS
+==================================================*/
+
+.mgs-buttons{
+
+display:flex;
+flex-wrap:wrap;
+gap:16px;
+
+margin-bottom:35px;
+
+}
+
+.mgs-btn{
+
+padding:14px 28px;
+
+border-radius:50px;
+
+text-decoration:none;
+
+font-weight:700;
+
+transition:.35s;
+
+display:inline-flex;
+align-items:center;
+gap:10px;
+
+}
+
+.btn-primary{
+
+background:linear-gradient(90deg,#00EAFF,#009dff);
+
+color:#000;
+
+box-shadow:0 10px 25px rgba(0,234,255,.25);
+
+}
+
+.btn-primary:hover{
+
+transform:translateY(-4px);
+
+}
+
+.btn-outline{
+
+border:1px solid rgba(255,255,255,.15);
+
+color:#fff;
+
+background:rgba(255,255,255,.05);
+
+backdrop-filter:blur(18px);
+
+}
+
+.btn-outline:hover{
+
+background:#00EAFF;
+color:#000;
+
+}
+
+/*==================================================
+HERO STATS
+==================================================*/
+
+.hero-stats{
+
+display:grid;
+grid-template-columns:repeat(4,1fr);
+
+gap:18px;
+
+margin-top:30px;
+
+}
+
+.hero-box{
+
+padding:20px;
+
+border-radius:18px;
+
+background:rgba(255,255,255,.04);
+
+border:1px solid rgba(255,255,255,.08);
+
+backdrop-filter:blur(16px);
+
+text-align:center;
+
+}
+
+.hero-box h2{
+
+font-size:34px;
+
+color:#00EAFF;
+
+margin-bottom:8px;
+
+}
+
+.hero-box p{
+
+font-size:14px;
+
+color:#bdbdbd;
+
+}
+
+/*==================================================
+STICKY NAVIGATION
+==================================================*/
+
+.mgs-nav{
+
+position:sticky;
+
+top:0;
+
+z-index:999;
+
+margin:30px 0;
+
+padding:14px;
+
+border-radius:18px;
+
+background:rgba(18,18,18,.88);
+
+backdrop-filter:blur(20px);
+
+border:1px solid rgba(255,255,255,.06);
+
+}
+
+.mgs-nav ul{
+
+display:flex;
+flex-wrap:wrap;
+
+justify-content:center;
+
+gap:12px;
+
+list-style:none;
+
+}
+
+.mgs-nav a{
+
+text-decoration:none;
+
+color:#ddd;
+
+padding:10px 18px;
+
+border-radius:40px;
+
+transition:.3s;
+
+font-size:14px;
+
+font-weight:600;
+
+}
+
+.mgs-nav a:hover{
+
+background:#00EAFF;
+color:#000;
+
+}
+
+/*==================================================
+SECTION TITLE
+==================================================*/
+
+.section-title{
+
+font-size:34px;
+font-weight:800;
+
+margin-bottom:14px;
+
+color:#00EAFF;
+
+}
+
+.section-sub{
+
+color:#bdbdbd;
+margin-bottom:35px;
+
+font-size:17px;
+
+}
+
+/*==================================================
+QUICK SEARCH BAR
+==================================================*/
+
+.mgs-search{
+
+display:flex;
+align-items:center;
+
+padding:18px 24px;
+
+border-radius:60px;
+
+background:#111;
+
+border:1px solid rgba(0,234,255,.18);
+
+margin-top:25px;
+
+}
+
+.mgs-search input{
+
+background:none;
+
+border:none;
+
+outline:none;
+
+color:white;
+
+width:100%;
+
+font-size:16px;
+
+}
+
+.mgs-search span{
+
+font-size:22px;
+
+color:#00EAFF;
+
+margin-right:15px;
+
+}
+
+/*==================================================
+SECTION SPACING
+==================================================*/
+
+.mgs-section{
+
+padding:70px 0;
+
+}
+
+/*==================================================
+RESPONSIVE
+==================================================*/
+
+@media(max-width:768px){
+
+.mgs-hero{
+
+padding:55px 25px;
+
+}
+
+.mgs-title{
+
+font-size:34px;
+
+}
+
+.hero-stats{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+.mgs-buttons{
+
+flex-direction:column;
+
+}
+
+.mgs-btn{
+
+justify-content:center;
+
+}
+
+.mgs-nav ul{
+
+justify-content:flex-start;
+overflow-x:auto;
+flex-wrap:nowrap;
+
+}
+
+}
+
+</style>
+
+<!--========================================================
+PROGRESS BAR
+=========================================================-->
+
+<div id="mgs-progress"></div>
+
+<div class="mgs-academy">
+
+<!--========================================================
+HERO
+=========================================================-->
+
+<section class="mgs-hero" id="home">
+
+<div class="mgs-badge">
+
+✨ MGS AI Academy v1.0 Enterprise Edition
+
+</div>
+
+<h1 class="mgs-title">
+
+Learn AI Prompt Engineering,
+Camera, Lighting & Motion Graphics Like a Professional
+
+</h1>
+
+<p class="mgs-subtitle">
+
+Master ChatGPT, Leonardo AI, Midjourney, Grok AI and Professional Camera Techniques through step-by-step tutorials, visual examples, WebP animations, prompt recipes and downloadable cheat sheets.
+
+</p>
+
+<div class="mgs-buttons">
+
+<a class="mgs-btn btn-primary" href="#quickstart">
+
+🚀 Start Learning
+
+</a>
+
+<a class="mgs-btn btn-outline" href="#youtube">
+
+▶ Watch Tutorials
+
+</a>
+
+<a class="mgs-btn btn-outline" href="#academy-search">
+
+🔍 Explore Academy
+
+</a>
+
+</div>
+
+<!-- SEARCH -->
+
+<div class="mgs-search" id="academy-search">
+
+<span>🔎</span>
+
+<input
+type="text"
+id="tutorialSearch"
+placeholder="Search camera angles, prompts, lighting, composition, video settings..."
+>
+
+</div>
+
+<!-- STATS -->
+
+<div class="hero-stats">
+
+<div class="hero-box">
+
+<h2>200+</h2>
+
+<p>Camera Tutorials</p>
+
+</div>
+
+<div class="hero-box">
+
+<h2>150+</h2>
+
+<p>AI Prompt Guides</p>
+
+</div>
+
+<div class="hero-box">
+
+<h2>100+</h2>
+
+<p>Tips & Tricks</p>
+
+</div>
+
+<div class="hero-box">
+
+<h2>40+</h2>
+
+<p>Video Lessons</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!--========================================================
+STICKY NAVIGATION
+=========================================================-->
+
+<nav class="mgs-nav">
+
+<ul>
+
+<li><a href="#quickstart">Quick Start</a></li>
+
+<li><a href="#prompts">Prompts</a></li>
+
+<li><a href="#camera">Camera</a></li>
+
+<li><a href="#lighting">Lighting</a></li>
+
+<li><a href="#composition">Composition</a></li>
+
+<li><a href="#imageai">Image AI</a></li>
+
+<li><a href="#videoai">Video AI</a></li>
+
+<li><a href="#glossary">Glossary</a></li>
+
+<li><a href="#downloads">Downloads</a></li>
+
+<li><a href="#faq">FAQ</a></li>
+
+</ul>
+
+</nav>
+
+<!--========================================================
+INTRODUCTION SECTION
+=========================================================-->
+
+<section class="mgs-section" id="quickstart">
+
+<h2 class="section-title">
+
+Welcome to Motion Graphics Studio AI Academy
+
+</h2>
+
+<p class="section-sub">
+
+This Academy is a complete learning platform for beginners and professionals who want to create high-quality AI images, cinematic videos, motion graphics, thumbnails, wedding edits, posters and professional prompt-based designs.
+
+</p>
+
+</section>
+
+<!-- PART 1 ENDS HERE -->
+
+<!-- =========================================================
+MGS AI ACADEMY — QUICK START SECTION
+PART 2
+========================================================= -->
+
+<section class="mgs-section" id="quickstart">
+
+<div class="mgs-heading">
+
+<span class="heading-badge">START HERE</span>
+
+<h2 class="section-title">
+🚀 Quick Start — Learn AI in 3 Steps
+</h2>
+
+<p class="section-sub">
+New to AI? Follow these three simple steps and generate your first professional AI image in less than 2 minutes.
+</p>
+
+</div>
+
+<div class="quick-grid">
+
+<div class="quick-card">
+
+<div class="quick-icon">📋</div>
+
+<h3>Step 1</h3>
+
+<h4>Copy Prompt</h4>
+
+<p>Open any Motion Graphics Studio blog post and copy the complete prompt.</p>
+
+<span class="quick-tag">Prompt + Negative Prompt</span>
+
+</div>
+
+<div class="quick-card">
+
+<div class="quick-icon">🤖</div>
+
+<h3>Step 2</h3>
+
+<h4>Paste into AI Tool</h4>
+
+<p>Paste the prompt into ChatGPT, Leonardo AI, Midjourney, Grok AI or another supported AI tool.</p>
+
+<span class="quick-tag">ChatGPT • Leonardo • Midjourney</span>
+
+</div>
+
+<div class="quick-card">
+
+<div class="quick-icon">✨</div>
+
+<h3>Step 3</h3>
+
+<h4>Generate HD Result</h4>
+
+<p>Generate, download and customize the image or video using our settings guide.</p>
+
+<span class="quick-tag">HD • 4K • Cinematic</span>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- =========================================================
+LEARNING ROADMAP
+========================================================= -->
+
+<section class="mgs-section" id="roadmap">
+
+<div class="mgs-heading">
+
+<span class="heading-badge">ROADMAP</span>
+
+<h2 class="section-title">
+🎓 Become an AI Prompt Expert
+</h2>
+
+<p class="section-sub">
+Complete every level to master professional AI image and video generation.
+</p>
+
+</div>
+
+<div class="roadmap-list">
+
+<div class="road-item beginner">
+<span class="road-level">LEVEL 1</span>
+<div>
+<h3>Prompt Basics</h3>
+<p>Copy Prompt, Negative Prompt, AI Tools.</p>
+</div>
+</div>
+
+<div class="road-item intermediate">
+<span class="road-level">LEVEL 2</span>
+<div>
+<h3>Camera & Composition</h3>
+<p>Angles, Shots, Motion, Lens, Framing.</p>
+</div>
+</div>
+
+<div class="road-item advanced">
+<span class="road-level">LEVEL 3</span>
+<div>
+<h3>Lighting & Color Science</h3>
+<p>Golden Hour, Rembrandt, Cinematic Color Styles.</p>
+</div>
+</div>
+
+<div class="road-item pro">
+<span class="road-level">LEVEL 4</span>
+<div>
+<h3>Professional Prompt Engineering</h3>
+<p>Create your own prompts for image and video generation.</p>
+</div>
+</div>
+
+<div class="road-item master">
+<span class="road-level">LEVEL 5</span>
+<div>
+<h3>MGS AI Master</h3>
+<p>Create cinematic images, videos and motion graphics professionally.</p>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<!-- =========================================================
+ACADEMY CATEGORIES
+========================================================= -->
+
+<section class="mgs-section" id="academy">
+
+<div class="mgs-heading">
+
+<span class="heading-badge">ACADEMY LIBRARY</span>
+
+<h2 class="section-title">
+📚 Explore MGS AI Academy
+</h2>
+
+<p class="section-sub">
+Browse tutorials by category.
+</p>
+
+</div>
+
+<div class="academy-grid">
+
+<div class="academy-card" data-search="prompt engineering chatgpt prompt">
+<div class="academy-icon">🧠</div>
+<h3>Prompt Engineering</h3>
+<p>Create better prompts professionally.</p>
+</div>
+
+<div class="academy-card" data-search="camera angles shots motion lens">
+<div class="academy-icon">📷</div>
+<h3>Camera Masterclass</h3>
+<p>Angles, Shot Sizes, Camera Motion & Lens Guide.</p>
+</div>
+
+<div class="academy-card" data-search="lighting golden hour rembrandt butterfly">
+<div class="academy-icon">💡</div>
+<h3>Lighting Masterclass</h3>
+<p>20+ Professional Lighting Tutorials.</p>
+</div>
+
+<div class="academy-card" data-search="composition rule of thirds framing symmetry">
+<div class="academy-icon">🎯</div>
+<h3>Composition Guide</h3>
+<p>Professional framing and composition.</p>
+</div>
+
+<div class="academy-card" data-search="color science cinematic teal orange vintage">
+<div class="academy-icon">🎨</div>
+<h3>Color Science</h3>
+<p>Cinematic Color Styles & Film Looks.</p>
+</div>
+
+<div class="academy-card" data-search="image ai generator settings aspect ratio cfg">
+<div class="academy-icon">🖼️</div>
+<h3>Image Generator AI</h3>
+<p>ChatGPT, Leonardo AI, Midjourney Settings.</p>
+</div>
+
+<div class="academy-card" data-search="video ai fps motion blur duration camera movement">
+<div class="academy-icon">🎬</div>
+<h3>Video Generator AI</h3>
+<p>Camera Motion, FPS, Duration & Cinematic Video Guide.</p>
+</div>
+
+<div class="academy-card" data-search="tips tricks ai portrait wedding thumbnail">
+<div class="academy-icon">🔥</div>
+<h3>Tips & Tricks</h3>
+<p>Professional AI workflow and hidden techniques.</p>
+</div>
+
+<div class="academy-card" data-search="glossary aperture iso depth of field">
+<div class="academy-icon">📖</div>
+<h3>AI Glossary</h3>
+<p>100+ AI & Camera Terms Explained.</p>
+</div>
+
+<div class="academy-card" data-search="downloads cheat sheet pdf camera guide">
+<div class="academy-icon">⬇️</div>
+<h3>Downloads</h3>
+<p>Cheat Sheets, Prompt Templates and Posters.</p>
+</div>
+
+<div class="academy-card" data-search="faq help support">
+<div class="academy-icon">❓</div>
+<h3>FAQ Center</h3>
+<p>Most common AI questions answered.</p>
+</div>
+
+<div class="academy-card" data-search="youtube tutorial playlist video">
+<div class="academy-icon">▶️</div>
+<h3>Video Tutorials</h3>
+<p>Complete YouTube Learning Playlist.</p>
+</div>
+
+</div>
+
+</section>
+
+/*==================================================
+PART 2 — QUICK START + ROADMAP + GRID
+==================================================*/
+
+.heading-badge{
+display:inline-block;
+padding:6px 14px;
+background:rgba(0,234,255,.12);
+border:1px solid rgba(0,234,255,.4);
+border-radius:50px;
+font-size:13px;
+font-weight:700;
+color:#00EAFF;
+margin-bottom:18px;
+}
+
+.quick-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:24px;
+margin-top:35px;
+}
+
+.quick-card{
+background:rgba(255,255,255,.04);
+border:1px solid rgba(255,255,255,.08);
+backdrop-filter:blur(20px);
+padding:28px;
+border-radius:22px;
+transition:.35s;
+}
+
+.quick-card:hover{
+transform:translateY(-8px);
+border-color:#00EAFF;
+box-shadow:0 15px 30px rgba(0,234,255,.15);
+}
+
+.quick-icon{
+font-size:44px;
+margin-bottom:18px;
+}
+
+.quick-card h3{
+color:#00EAFF;
+margin-bottom:8px;
+}
+
+.quick-card h4{
+margin-bottom:12px;
+}
+
+.quick-card p{
+color:#bdbdbd;
+font-size:15px;
+}
+
+.quick-tag{
+display:inline-block;
+margin-top:18px;
+padding:6px 12px;
+background:#00EAFF22;
+color:#00EAFF;
+border-radius:30px;
+font-size:13px;
+font-weight:700;
+}
+
+/* ROADMAP */
+
+.roadmap-list{
+display:flex;
+flex-direction:column;
+gap:18px;
+margin-top:30px;
+}
+
+.road-item{
+display:flex;
+gap:20px;
+align-items:center;
+padding:22px;
+border-radius:18px;
+background:#151515;
+border-left:5px solid #00EAFF;
+}
+
+.road-level{
+min-width:90px;
+font-size:12px;
+font-weight:800;
+color:#00EAFF;
+}
+
+.beginner{border-color:#22C55E;}
+.intermediate{border-color:#00EAFF;}
+.advanced{border-color:#8B5CF6;}
+.pro{border-color:#FF9D00;}
+.master{border-color:#FF2FB5;}
+
+/* CATEGORY GRID */
+
+.academy-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+gap:24px;
+margin-top:35px;
+}
+
+.academy-card{
+background:#161616;
+border:1px solid rgba(255,255,255,.08);
+padding:26px;
+border-radius:20px;
+transition:.3s;
+cursor:pointer;
+}
+
+.academy-card:hover{
+transform:translateY(-8px);
+border-color:#00EAFF;
+box-shadow:0 15px 30px rgba(0,234,255,.15);
+}
+
+.academy-icon{
+font-size:42px;
+margin-bottom:16px;
+}
+
+.academy-card h3{
+margin-bottom:10px;
+}
+
+.academy-card p{
+color:#bdbdbd;
+font-size:14px;
+}
+
+<script>
+
+/*===========================================
+LIVE SEARCH
+===========================================*/
+
+const searchBox=document.getElementById("tutorialSearch");
+
+if(searchBox){
+
+searchBox.addEventListener("keyup",function(){
+
+let value=this.value.toLowerCase();
+
+document.querySelectorAll(".academy-card").forEach(card=>{
+
+let text=card.dataset.search.toLowerCase();
+
+card.style.display=text.includes(value) ? "block":"none";
+
+});
+
+});
+
+}
+
+/*===========================================
+SCROLL PROGRESS BAR
+===========================================*/
+
+window.addEventListener("scroll",()=>{
+
+const scrollTop=document.documentElement.scrollTop;
+
+const scrollHeight=document.documentElement.scrollHeight-document.documentElement.clientHeight;
+
+const progress=(scrollTop/scrollHeight)*100;
+
+document.getElementById("mgs-progress").style.width=progress+"%";
+
+});
+
+</script>
+
+<!-- =========================================================
+MGS AI ACADEMY — PROMPT LEARNING CENTER
+MODULE 01 — PART 3A
+========================================================= -->
+
+<section class="mgs-section" id="prompts">
+
+<div class="mgs-heading">
+
+<span class="heading-badge">PROMPT LEARNING CENTER</span>
+
+<h2 class="section-title">
+🧠 How AI Prompts Work Professionally
+</h2>
+
+<p class="section-sub">
+Understand every part of an AI prompt before using it. Motion Graphics Studio prompts follow a professional structure that works across ChatGPT, Leonardo AI, Grok AI and Midjourney.
+</p>
+
+</div>
+
+<!-- Prompt Anatomy -->
+
+<div class="prompt-anatomy">
+
+<div class="anatomy-card">
+<div class="anatomy-icon">🎯</div>
+<h3>Subject</h3>
+<p>The main object or person AI should generate.</p>
+<span>Example: Indian bride portrait</span>
+</div>
+
+<div class="anatomy-card">
+<div class="anatomy-icon">📷</div>
+<h3>Camera</h3>
+<p>Angle, shot size and focal length.</p>
+<span>Example: eye level, close-up, 85mm lens</span>
+</div>
+
+<div class="anatomy-card">
+<div class="anatomy-icon">💡</div>
+<h3>Lighting</h3>
+<p>Professional lighting setup.</p>
+<span>Golden hour • Rembrandt • Softbox</span>
+</div>
+
+<div class="anatomy-card">
+<div class="anatomy-icon">🎨</div>
+<h3>Style</h3>
+<p>Photography or cinematic look.</p>
+<span>Cinematic • DSLR • Hyper Realistic</span>
+</div>
+
+<div class="anatomy-card">
+<div class="anatomy-icon">✨</div>
+<h3>Quality</h3>
+<p>Resolution and details.</p>
+<span>Ultra HD • HDR • Highly detailed</span>
+</div>
+
+<div class="anatomy-card">
+<div class="anatomy-icon">🚫</div>
+<h3>Negative Prompt</h3>
+<p>Tell AI what should not appear.</p>
+<span>Blur, extra fingers, watermark...</span>
+</div>
+
+</div>
+
+<!-- Formula -->
+
+<div class="formula-box">
+
+<h3>⭐ MGS Professional Prompt Formula</h3>
+
+<div class="formula-scroll">
+
+<div class="formula-item cyan">Subject</div>
+<div class="formula-plus">+</div>
+
+<div class="formula-item purple">Action</div>
+<div class="formula-plus">+</div>
+
+<div class="formula-item orange">Camera</div>
+<div class="formula-plus">+</div>
+
+<div class="formula-item green">Lens</div>
+<div class="formula-plus">+</div>
+
+<div class="formula-item cyan">Lighting</div>
+<div class="formula-plus">+</div>
+
+<div class="formula-item purple">Composition</div>
+<div class="formula-plus">+</div>
+
+<div class="formula-item orange">Style</div>
+<div class="formula-plus">+</div>
+
+<div class="formula-item green">Color</div>
+<div class="formula-plus">+</div>
+
+<div class="formula-item cyan">Quality</div>
+<div class="formula-plus">+</div>
+
+<div class="formula-item red">Negative Prompt</div>
+
+</div>
+
+<p class="formula-note">
+Every Motion Graphics Studio prompt follows this professional order.
+</p>
+
+</div>
+
+<!-- Prompt Tool Tabs -->
+
+<div class="tool-tabs">
+
+<button class="tool-tab active" data-tool="chatgpt">ChatGPT</button>
+
+<button class="tool-tab" data-tool="leonardo">Leonardo AI</button>
+
+<button class="tool-tab" data-tool="grok">Grok AI</button>
+
+<button class="tool-tab" data-tool="midjourney">Midjourney</button>
+
+</div>
+
+<!-- ChatGPT -->
+
+<div class="tool-content active" id="chatgpt">
+
+<div class="tool-header">
+
+<h3>🟢 ChatGPT Image Prompt</h3>
+
+<span>Best for realistic images & editing</span>
+
+</div>
+
+<div class="prompt-box">
+
+<div class="prompt-top">
+
+<strong>Main Prompt</strong>
+
+<button class="copy-btn" data-copy="chatgptPrompt">
+📋 Copy
+</button>
+
+</div>
+
+<textarea id="chatgptPrompt" readonly>
+
+Ultra realistic portrait of an Indian bride wearing traditional Maharashtrian wedding jewelry, eye level close-up shot, 85mm DSLR lens, golden hour cinematic lighting, shallow depth of field, natural skin texture, ultra HD, HDR, highly detailed.
+
+</textarea>
+
+</div>
+
+<div class="prompt-box negative">
+
+<div class="prompt-top">
+
+<strong>Negative Prompt</strong>
+
+<button class="copy-btn" data-copy="chatgptNegative">
+📋 Copy
+</button>
+
+</div>
+
+<textarea id="chatgptNegative" readonly>
+
+blurry face, low quality, watermark, text, logo, extra fingers, extra arms, duplicate face, distorted anatomy, cropped body, oversaturated skin
+
+</textarea>
+
+</div>
+
+</div>
+
+<!-- Leonardo -->
+
+<div class="tool-content" id="leonardo">
+
+<div class="tool-header">
+
+<h3>🔵 Leonardo AI Prompt</h3>
+
+<span>Best for portrait, fantasy & cinematic art</span>
+
+</div>
+
+<div class="prompt-box">
+
+<div class="prompt-top">
+
+<strong>Main Prompt</strong>
+
+<button class="copy-btn" data-copy="leoPrompt">
+📋 Copy
+</button>
+
+</div>
+
+<textarea id="leoPrompt" readonly>
+
+Hyper realistic Indian bridal portrait, cinematic lighting, DSLR photography, 85mm lens, high detail skin texture, volumetric light, masterpiece, HDR, ultra realistic.
+
+</textarea>
+
+</div>
+
+</div>
+
+<!-- Grok -->
+
+<div class="tool-content" id="grok">
+
+<div class="tool-header">
+
+<h3>⚫ Grok AI Prompt</h3>
+
+<span>Best for creative realistic images</span>
+
+</div>
+
+<div class="prompt-box">
+
+<div class="prompt-top">
+
+<strong>Main Prompt</strong>
+
+<button class="copy-btn" data-copy="grokPrompt">
+📋 Copy
+</button>
+
+</div>
+
+<textarea id="grokPrompt" readonly>
+
+Professional portrait photograph, Indian woman smiling naturally, cinematic golden light, 50mm portrait lens, natural skin, vibrant colors, ultra realistic.
+
+</textarea>
+
+</div>
+
+</div>
+
+<!-- Midjourney -->
+
+<div class="tool-content" id="midjourney">
+
+<div class="tool-header">
+
+<h3>🟣 Midjourney Prompt</h3>
+
+<span>Best for artistic cinematic visuals</span>
+
+</div>
+
+<div class="prompt-box">
+
+<div class="prompt-top">
+
+<strong>Main Prompt</strong>
+
+<button class="copy-btn" data-copy="mjPrompt">
+📋 Copy
+</button>
+
+</div>
+
+<textarea id="mjPrompt" readonly>
+
+Indian bridal portrait, cinematic lighting, shallow depth of field, 85mm lens, ultra realistic skin, masterpiece, volumetric lighting --ar 4:5 --stylize 300 --quality 2
+
+</textarea>
+
+</div>
+
+</div>
+
+<!-- Expandable Prompt Example -->
+
+<div class="prompt-expand">
+
+<button class="expand-btn">
+
+📖 View Complete Professional Prompt
+
+</button>
+
+<div class="expand-content">
+
+<textarea readonly>
+
+Subject:
+Indian bridal portrait wearing traditional Maharashtrian jewelry.
+
+Camera:
+Eye level, close-up, 85mm lens.
+
+Lighting:
+Golden hour cinematic rim light.
+
+Composition:
+Rule of thirds with shallow depth of field.
+
+Style:
+Hyper realistic DSLR photography.
+
+Color:
+Warm cinematic teal-orange.
+
+Quality:
+Ultra HD, HDR, masterpiece, highly detailed.
+
+Negative Prompt:
+extra fingers, blurry, watermark, text, logo, low quality, distorted face
+
+</textarea>
+
+</div>
+
+</div>
+
+</section>
+
+/*==================================================
+PART 3A — PROMPT LEARNING CENTER
+==================================================*/
+
+.prompt-anatomy{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:24px;
+margin-top:35px;
+}
+
+.anatomy-card{
+background:#161616;
+border:1px solid rgba(255,255,255,.08);
+padding:25px;
+border-radius:20px;
+transition:.3s;
+}
+
+.anatomy-card:hover{
+border-color:#00EAFF;
+transform:translateY(-6px);
+box-shadow:0 12px 25px rgba(0,234,255,.15);
+}
+
+.anatomy-icon{
+font-size:38px;
+margin-bottom:15px;
+}
+
+.anatomy-card h3{
+color:#00EAFF;
+margin-bottom:10px;
+}
+
+.anatomy-card p{
+color:#bdbdbd;
+font-size:14px;
+margin-bottom:10px;
+}
+
+.anatomy-card span{
+font-size:13px;
+color:#7ddcff;
+}
+
+.formula-box{
+margin-top:50px;
+padding:30px;
+border-radius:22px;
+background:linear-gradient(135deg,#09171c,#111827);
+border:1px solid rgba(0,234,255,.15);
+}
+
+.formula-box h3{
+margin-bottom:25px;
+color:#00EAFF;
+}
+
+.formula-scroll{
+display:flex;
+flex-wrap:wrap;
+gap:12px;
+align-items:center;
+}
+
+.formula-item{
+padding:10px 18px;
+border-radius:40px;
+font-size:14px;
+font-weight:700;
+}
+
+.formula-plus{
+color:#ffffff;
+font-size:22px;
+}
+
+.cyan{background:#00EAFF22;color:#00EAFF;}
+.purple{background:#8B5CF622;color:#CBA8FF;}
+.orange{background:#FF9D0022;color:#FFBF4A;}
+.green{background:#22C55E22;color:#22C55E;}
+.red{background:#FF4D4D22;color:#FF7373;}
+
+.formula-note{
+margin-top:25px;
+color:#bdbdbd;
+}
+
+.tool-tabs{
+display:flex;
+flex-wrap:wrap;
+gap:12px;
+margin-top:45px;
+margin-bottom:30px;
+}
+
+.tool-tab{
+padding:12px 22px;
+border-radius:40px;
+background:#1b1b1b;
+border:1px solid rgba(255,255,255,.08);
+color:white;
+cursor:pointer;
+font-weight:700;
+transition:.3s;
+}
+
+.tool-tab.active{
+background:#00EAFF;
+color:black;
+}
+
+.tool-content{
+display:none;
+animation:fade .35s ease;
+}
+
+.tool-content.active{
+display:block;
+}
+
+@keyframes fade{
+from{opacity:0;transform:translateY(10px);}
+to{opacity:1;transform:none;}
+}
+
+.tool-header{
+display:flex;
+justify-content:space-between;
+flex-wrap:wrap;
+margin-bottom:18px;
+}
+
+.tool-header span{
+color:#00EAFF;
+font-size:14px;
+}
+
+.prompt-box{
+background:#151515;
+border:1px solid rgba(255,255,255,.08);
+padding:20px;
+border-radius:18px;
+margin-bottom:25px;
+}
+
+.prompt-box.negative{
+border-color:#FF4D4D44;
+}
+
+.prompt-top{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:15px;
+}
+
+.prompt-box textarea{
+width:100%;
+height:140px;
+background:#0d0d0d;
+color:#fff;
+border:none;
+padding:18px;
+border-radius:14px;
+resize:none;
+font-size:14px;
+line-height:1.8;
+}
+
+.copy-btn{
+background:#00EAFF;
+border:none;
+padding:10px 18px;
+border-radius:30px;
+font-weight:700;
+cursor:pointer;
+}
+
+.copy-btn:hover{
+background:#34F5FF;
+}
+
+.prompt-expand{
+margin-top:35px;
+}
+
+.expand-btn{
+width:100%;
+background:#181818;
+color:white;
+padding:18px;
+border:none;
+border-radius:18px;
+cursor:pointer;
+font-size:15px;
+font-weight:700;
+text-align:left;
+}
+
+.expand-content{
+display:none;
+padding-top:20px;
+}
+
+.expand-content textarea{
+width:100%;
+height:260px;
+background:#111;
+color:#fff;
+border:none;
+padding:18px;
+border-radius:16px;
+resize:none;
+line-height:1.8;
+}
+
+<script>
+
+/*==========================================
+TOOL TABS
+==========================================*/
+
+document.querySelectorAll(".tool-tab").forEach(btn=>{
+
+btn.onclick=()=>{
+
+document.querySelectorAll(".tool-tab").forEach(b=>b.classList.remove("active"));
+
+document.querySelectorAll(".tool-content").forEach(c=>c.classList.remove("active"));
+
+btn.classList.add("active");
+
+document.getElementById(btn.dataset.tool).classList.add("active");
+
+};
+
+});
+
+/*==========================================
+COPY PROMPT BUTTON
+==========================================*/
+
+document.querySelectorAll(".copy-btn").forEach(btn=>{
+
+btn.onclick=()=>{
+
+const text=document.getElementById(btn.dataset.copy).value;
+
+navigator.clipboard.writeText(text);
+
+const old=btn.innerHTML;
+
+btn.innerHTML="✅ Copied";
+
+setTimeout(()=>btn.innerHTML=old,1800);
+
+};
+
+});
+
+/*==========================================
+EXPAND PROMPT
+==========================================*/
+
+document.querySelector(".expand-btn").onclick=function(){
+
+const box=document.querySelector(".expand-content");
+
+box.style.display=box.style.display==="block" ? "none":"block";
+
+};
+
+</script>
+
+<!-- =========================================================
+MGS AI ACADEMY — BEFORE / AFTER SLIDER
+MODULE 01 — PART 3B
+========================================================= -->
+
+<section class="mgs-section" id="beforeafter">
+
+<div class="mgs-heading">
+
+<span class="heading-badge">BEFORE / AFTER GUIDE</span>
+
+<h2 class="section-title">
+✨ Before vs After — See What a Good Prompt Can Do
+</h2>
+
+<p class="section-sub">
+Move the slider to compare the original image with the AI generated professional result.
+</p>
+
+</div>
+
+<div class="ba-slider">
+
+<div class="ba-image before">
+<img src="YOUR_BEFORE_IMAGE.webp" alt="Before AI Editing">
+</div>
+
+<div class="ba-image after" id="afterImage">
+<img src="YOUR_AFTER_IMAGE.webp" alt="After AI Editing">
+</div>
+
+<input type="range" min="0" max="100" value="50" class="slider-range" id="beforeAfterRange">
+
+<div class="slider-line" id="sliderLine"></div>
+
+<div class="slider-button" id="sliderButton">↔</div>
+
+<div class="label-before">BEFORE</div>
+
+<div class="label-after">AFTER</div>
+
+</div>
+
+</section>
+
+<!-- =========================================================
+PROMPT QUALITY SCORE
+========================================================= -->
+
+<section class="mgs-section" id="qualityscore">
+
+<div class="mgs-heading">
+
+<span class="heading-badge">PROMPT QUALITY CHECKER</span>
+
+<h2 class="section-title">
+📊 Prompt Quality Score
+</h2>
+
+<p class="section-sub">
+Check whether your prompt contains all important professional keywords.
+</p>
+
+</div>
+
+<div class="quality-card">
+
+<div class="quality-header">
+
+<div class="score-circle">
+<span id="scoreValue">0</span>
+</div>
+
+<div>
+
+<h3>Your Prompt Score</h3>
+
+<p id="scoreLabel">Complete the checklist below.</p>
+
+</div>
+
+</div>
+
+<div class="quality-list">
+
+<label><input type="checkbox" class="quality-check"> Subject Included</label>
+
+<label><input type="checkbox" class="quality-check"> Camera Angle Included</label>
+
+<label><input type="checkbox" class="quality-check"> Lens Mentioned</label>
+
+<label><input type="checkbox" class="quality-check"> Lighting Mentioned</label>
+
+<label><input type="checkbox" class="quality-check"> Composition Mentioned</label>
+
+<label><input type="checkbox" class="quality-check"> Style Mentioned</label>
+
+<label><input type="checkbox" class="quality-check"> Color Mentioned</label>
+
+<label><input type="checkbox" class="quality-check"> Quality Keywords Included</label>
+
+<label><input type="checkbox" class="quality-check"> Negative Prompt Added</label>
+
+<label><input type="checkbox" class="quality-check"> Aspect Ratio Included</label>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- =========================================================
+READY TO USE PROMPTS
+========================================================= -->
+
+<section class="mgs-section" id="promptlibrary">
+
+<div class="mgs-heading">
+
+<span class="heading-badge">READY TO USE PROMPTS</span>
+
+<h2 class="section-title">
+🔥 Professional Prompt Examples
+</h2>
+
+</div>
+
+<div class="prompt-grid">
+
+<!-- CARD 1 -->
+
+<div class="ready-card">
+
+<div class="ready-tag">Portrait</div>
+
+<h3>Professional Portrait</h3>
+
+<textarea readonly id="prompt1">Ultra realistic Indian portrait, eye level, 85mm lens, golden hour lighting, shallow depth of field, cinematic DSLR photography, HDR, ultra HD.</textarea>
+
+<button class="copy-btn" data-copy="prompt1">📋 Copy Prompt</button>
+
+</div>
+
+<!-- CARD 2 -->
+
+<div class="ready-card">
+
+<div class="ready-tag">Wedding</div>
+
+<h3>Wedding Cinematic</h3>
+
+<textarea readonly id="prompt2">Indian bride and groom, romantic wedding portrait, golden sunset, cinematic lighting, 50mm DSLR, warm color grading, ultra realistic.</textarea>
+
+<button class="copy-btn" data-copy="prompt2">📋 Copy Prompt</button>
+
+</div>
+
+<!-- CARD 3 -->
+
+<div class="ready-card">
+
+<div class="ready-tag">Thumbnail</div>
+
+<h3>YouTube Thumbnail</h3>
+
+<textarea readonly id="prompt3">Close-up face, expressive emotion, vibrant background, cinematic lighting, sharp details, 16:9 thumbnail composition.</textarea>
+
+<button class="copy-btn" data-copy="prompt3">📋 Copy Prompt</button>
+
+</div>
+
+<!-- CARD 4 -->
+
+<div class="ready-card">
+
+<div class="ready-tag">Product</div>
+
+<h3>Product Photography</h3>
+
+<textarea readonly id="prompt4">Luxury perfume bottle, studio softbox lighting, 45-degree angle, black reflective surface, ultra realistic product photography.</textarea>
+
+<button class="copy-btn" data-copy="prompt4">📋 Copy Prompt</button>
+
+</div>
+
+<!-- CARD 5 -->
+
+<div class="ready-card">
+
+<div class="ready-tag">Food</div>
+
+<h3>Food Photography</h3>
+
+<textarea readonly id="prompt5">Indian biryani top view, natural window light, realistic texture, macro food photography, HDR.</textarea>
+
+<button class="copy-btn" data-copy="prompt5">📋 Copy Prompt</button>
+
+</div>
+
+<!-- CARD 6 -->
+
+<div class="ready-card">
+
+<div class="ready-tag">Motion Graphics</div>
+
+<h3>Neon Motion Poster</h3>
+
+<textarea readonly id="prompt6">Futuristic cyberpunk poster, glowing cyan purple neon, volumetric lighting, motion graphics style, ultra HD.</textarea>
+
+<button class="copy-btn" data-copy="prompt6">📋 Copy Prompt</button>
+
+</div>
+
+<!-- CARD 7 -->
+
+<div class="ready-card">
+
+<div class="ready-tag">Instagram Reel</div>
+
+<h3>Cinematic Reel Frame</h3>
+
+<textarea readonly id="prompt7">Vertical cinematic portrait, 9:16 aspect ratio, rim lighting, handheld camera, realistic skin texture.</textarea>
+
+<button class="copy-btn" data-copy="prompt7">📋 Copy Prompt</button>
+
+</div>
+
+<!-- CARD 8 -->
+
+<div class="ready-card">
+
+<div class="ready-tag">AI Background</div>
+
+<h3>Luxury Background</h3>
+
+<textarea readonly id="prompt8">Luxury black gold abstract background, premium texture, glowing particles, 8K wallpaper quality.</textarea>
+
+<button class="copy-btn" data-copy="prompt8">📋 Copy Prompt</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- =========================================================
+PROMPT CHECKLIST
+========================================================= -->
+
+<section class="mgs-section" id="promptchecklist">
+
+<div class="mgs-heading">
+
+<span class="heading-badge">PROMPT CHECKLIST</span>
+
+<h2 class="section-title">
+✅ Before Generating Any AI Image
+</h2>
+
+</div>
+
+<div class="check-card">
+
+<label><input type="checkbox"> Subject is clearly defined.</label>
+
+<label><input type="checkbox"> Camera Angle is selected.</label>
+
+<label><input type="checkbox"> Lens is selected.</label>
+
+<label><input type="checkbox"> Lighting is selected.</label>
+
+<label><input type="checkbox"> Composition is selected.</label>
+
+<label><input type="checkbox"> Color Style is selected.</label>
+
+<label><input type="checkbox"> Negative Prompt is added.</label>
+
+<label><input type="checkbox"> Aspect Ratio is selected.</label>
+
+<label><input type="checkbox"> Quality keywords are included.</label>
+
+<label><input type="checkbox"> AI Tool is selected.</label>
+
+</div>
+
+</section>
+
+<!-- =========================================================
+AI MISTAKES GUIDE
+========================================================= -->
+
+<section class="mgs-section" id="mistakes">
+
+<div class="mgs-heading">
+
+<span class="heading-badge">COMMON AI MISTAKES</span>
+
+<h2 class="section-title">
+🚫 AI Mistakes & How to Fix Them
+</h2>
+
+</div>
+
+<div class="mistake-grid">
+
+<div class="mistake-card">
+
+<h3>❌ Blurry Face</h3>
+
+<p>Add: ultra detailed face, sharp focus, natural skin texture.</p>
+
+</div>
+
+<div class="mistake-card">
+
+<h3>❌ Extra Fingers</h3>
+
+<p>Negative Prompt: extra fingers, malformed hands, bad anatomy.</p>
+
+</div>
+
+<div class="mistake-card">
+
+<h3>❌ Plastic Skin</h3>
+
+<p>Add: realistic pores, skin texture, natural complexion.</p>
+
+</div>
+
+<div class="mistake-card">
+
+<h3>❌ Flat Lighting</h3>
+
+<p>Add: cinematic rim light, soft light, volumetric lighting.</p>
+
+</div>
+
+<div class="mistake-card">
+
+<h3>❌ Wrong Background</h3>
+
+<p>Specify: luxury studio background, shallow depth of field.</p>
+
+</div>
+
+<div class="mistake-card">
+
+<h3>❌ Low Quality Image</h3>
+
+<p>Add: HDR, ultra HD, masterpiece, highly detailed, 8K.</p>
+
+</div>
+
+</div>
+
+</section>
+
+/* =========================================================
+PART 3B — BEFORE AFTER + PROMPT LIBRARY
+========================================================= */
+
+.ba-slider{
+position:relative;
+width:100%;
+max-width:900px;
+margin:40px auto;
+border-radius:24px;
+overflow:hidden;
+border:1px solid rgba(255,255,255,.08);
+background:#111;
+}
+
+.ba-slider img{
+width:100%;
+display:block;
+}
+
+.ba-image.after{
+position:absolute;
+top:0;
+left:0;
+width:50%;
+overflow:hidden;
+}
+
+.slider-range{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+opacity:0;
+cursor:ew-resize;
+z-index:5;
+}
+
+.slider-line{
+position:absolute;
+top:0;
+left:50%;
+width:3px;
+height:100%;
+background:#00EAFF;
+z-index:4;
+}
+
+.slider-button{
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+width:44px;
+height:44px;
+border-radius:50%;
+background:#00EAFF;
+display:flex;
+align-items:center;
+justify-content:center;
+font-weight:bold;
+color:black;
+z-index:4;
+}
+
+.label-before,
+.label-after{
+position:absolute;
+top:18px;
+padding:6px 12px;
+background:#00000099;
+border-radius:20px;
+font-size:12px;
+font-weight:700;
+z-index:4;
+}
+
+.label-before{left:18px;}
+.label-after{right:18px;}
+
+.quality-card{
+background:#161616;
+padding:28px;
+border-radius:24px;
+border:1px solid rgba(255,255,255,.08);
+}
+
+.quality-header{
+display:flex;
+align-items:center;
+gap:20px;
+margin-bottom:24px;
+}
+
+.score-circle{
+width:90px;
+height:90px;
+border-radius:50%;
+background:#00EAFF22;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:28px;
+font-weight:800;
+color:#00EAFF;
+border:3px solid #00EAFF;
+}
+
+.quality-list{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+gap:12px;
+}
+
+.quality-list label{
+background:#111;
+padding:14px;
+border-radius:14px;
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.prompt-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:24px;
+}
+
+.ready-card{
+background:#161616;
+padding:24px;
+border-radius:20px;
+border:1px solid rgba(255,255,255,.08);
+}
+
+.ready-tag{
+display:inline-block;
+padding:6px 12px;
+border-radius:30px;
+background:#00EAFF22;
+color:#00EAFF;
+font-size:12px;
+font-weight:700;
+margin-bottom:14px;
+}
+
+.ready-card textarea{
+width:100%;
+height:120px;
+background:#0f0f0f;
+border:none;
+color:white;
+padding:14px;
+border-radius:12px;
+resize:none;
+margin:15px 0;
+font-size:13px;
+line-height:1.7;
+}
+
+.check-card{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:15px;
+}
+
+.check-card label{
+background:#161616;
+padding:16px;
+border-radius:16px;
+display:flex;
+gap:10px;
+align-items:center;
+}
+
+.mistake-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:22px;
+}
+
+.mistake-card{
+background:#161616;
+padding:22px;
+border-radius:18px;
+border-left:4px solid #ff4d4d;
+}
+
+.mistake-card h3{
+margin-bottom:12px;
+color:#ff7373;
+}
+
+<script>
+
+/* ==========================================
+BEFORE / AFTER SLIDER
+========================================== */
+
+const range=document.getElementById("beforeAfterRange");
+const after=document.getElementById("afterImage");
+const line=document.getElementById("sliderLine");
+const button=document.getElementById("sliderButton");
+
+if(range){
+
+range.addEventListener("input",()=>{
+
+const value=range.value;
+
+after.style.width=value+"%";
+line.style.left=value+"%";
+button.style.left=value+"%";
+
+});
+
+}
+
+/* ==========================================
+PROMPT QUALITY SCORE
+========================================== */
+
+const checks=document.querySelectorAll(".quality-check");
+const scoreValue=document.getElementById("scoreValue");
+const scoreLabel=document.getElementById("scoreLabel");
+
+checks.forEach(item=>{
+
+item.addEventListener("change",()=>{
+
+let score=0;
+
+checks.forEach(c=>{
+if(c.checked) score+=10;
+});
+
+scoreValue.innerText=score;
+
+if(score<40){
+scoreLabel.innerText="Beginner Prompt";
+}
+else if(score<70){
+scoreLabel.innerText="Good Prompt";
+}
+else if(score<90){
+scoreLabel.innerText="Professional Prompt";
+}
+else{
+scoreLabel.innerText="MGS Certified Prompt";
+}
+
+});
+
+});
+
+</script>
+
+<!-- =========================================================
+ MGS AI ACADEMY — YOUTUBE LEARNING CENTER
+ MODULE 01 — PART 4A-1
+========================================================= -->
+
+<section class="mgs-section" id="youtube">
+
+<div class="mgs-heading">
+
+<span class="heading-badge">VIDEO LEARNING CENTER</span>
+
+<h2 class="section-title">
+🎥 Learn AI with Motion Graphics Studio Videos
+</h2>
+
+<p class="section-sub">
+Watch complete tutorials for ChatGPT, Leonardo AI, Grok AI, Midjourney, Camera Masterclass and Motion Graphics.
+</p>
+
+</div>
+
+<!-- ================= FEATURED VIDEO HERO ================= -->
+
+<div class="yt-featured">
+
+<div class="yt-left">
+
+<div class="yt-badge">FEATURED PLAYLIST</div>
+
+<h3>
+MGS AI Academy — Complete Beginner to Professional Course
+</h3>
+
+<p>
+Start with Prompt Basics, then Camera Masterclass, Lighting, Composition, AI Image Generation and Professional Video Prompts.
+</p>
+
+<div class="yt-buttons">
+
+<a href="#playlist" class="mgs-btn btn-primary">
+▶ Watch Playlist
+</a>
+
+<a href="#videolibrary" class="mgs-btn btn-outline">
+📚 Browse Tutorials
+</a>
+
+</div>
+
+</div>
+
+<div class="yt-right">
+
+<div class="yt-preview">
+
+<div class="yt-play-icon">▶</div>
+
+<div class="yt-preview-text">
+<p>MGS AI Academy Playlist</p>
+<span>Replace this with your YouTube Playlist</span>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ================= PLAYLIST EMBED ================= -->
+
+<div class="playlist-card" id="playlist">
+
+<div class="playlist-top">
+
+<h3>📺 YouTube Playlist</h3>
+
+<span>Replace PLAYLIST_ID after uploading videos.</span>
+
+</div>
+
+<div class="playlist-frame">
+
+<iframe
+src="https://www.youtube.com/embed/videoseries?list=PLAYLIST_ID"
+title="Motion Graphics Studio AI Academy Playlist"
+allowfullscreen
+loading="lazy">
+</iframe>
+
+</div>
+
+</div>
+
+<!-- ================= VIDEO SEARCH ================= -->
+
+<div class="video-search-box">
+
+<div class="search-icon">🔍</div>
+
+<input
+type="text"
+id="videoSearch"
+placeholder="Search videos (camera, lighting, ChatGPT, portrait, wedding...)">
+
+</div>
+
+<!-- ================= TOOL FILTERS ================= -->
+
+<div class="tool-filter-bar">
+
+<button class="tool-filter active" data-tool="all">
+🌐 All Tutorials
+</button>
+
+<button class="tool-filter" data-tool="chatgpt">
+🤖 ChatGPT
+</button>
+
+<button class="tool-filter" data-tool="leonardo">
+🎨 Leonardo AI
+</button>
+
+<button class="tool-filter" data-tool="grok">
+⚡ Grok AI
+</button>
+
+<button class="tool-filter" data-tool="midjourney">
+🟣 Midjourney
+</button>
+
+<button class="tool-filter" data-tool="camera">
+📷 Camera
+</button>
+
+<button class="tool-filter" data-tool="lighting">
+💡 Lighting
+</button>
+
+<button class="tool-filter" data-tool="composition">
+🎯 Composition
+</button>
+
+<button class="tool-filter" data-tool="videoai">
+🎬 Video AI
+</button>
+
+</div>
+
+<!-- ================= CATEGORY STRIP ================= -->
+
+<div class="category-strip">
+
+<div class="cat-chip">Prompt Basics</div>
+<div class="cat-chip">Camera Angles</div>
+<div class="cat-chip">Shot Sizes</div>
+<div class="cat-chip">Camera Motion</div>
+<div class="cat-chip">Lens Guide</div>
+<div class="cat-chip">Lighting Guide</div>
+<div class="cat-chip">Composition Guide</div>
+<div class="cat-chip">Color Science</div>
+<div class="cat-chip">Image Generator AI</div>
+<div class="cat-chip">Video Generator AI</div>
+<div class="cat-chip">Wedding Editing</div>
+<div class="cat-chip">Thumbnail Design</div>
+
+</div>
+
+</section>
+
+/*==================================================
+ PART 4A-1 — VIDEO LEARNING CENTER
+==================================================*/
+
+.yt-featured{
+
+display:grid;
+grid-template-columns:1.1fr .9fr;
+gap:35px;
+
+padding:35px;
+
+margin-top:30px;
+
+background:
+linear-gradient(135deg,#08151a,#111827,#170d26);
+
+border:1px solid rgba(0,234,255,.12);
+
+border-radius:28px;
+
+overflow:hidden;
+
+position:relative;
+
+}
+
+.yt-featured::before{
+
+content:'';
+
+position:absolute;
+
+width:260px;
+height:260px;
+
+background:radial-gradient(circle,#00EAFF30,transparent 70%);
+
+left:-60px;
+top:-60px;
+
+}
+
+.yt-featured::after{
+
+content:'';
+
+position:absolute;
+
+width:240px;
+height:240px;
+
+background:radial-gradient(circle,#8B5CF630,transparent 70%);
+
+right:-70px;
+bottom:-70px;
+
+}
+
+.yt-left,
+.yt-right{
+position:relative;
+z-index:2;
+}
+
+.yt-badge{
+
+display:inline-block;
+
+padding:8px 16px;
+
+background:#00EAFF22;
+
+color:#00EAFF;
+
+border-radius:30px;
+
+font-size:13px;
+
+font-weight:700;
+
+margin-bottom:18px;
+
+}
+
+.yt-left h3{
+
+font-size:32px;
+
+line-height:1.3;
+
+margin-bottom:18px;
+
+}
+
+.yt-left p{
+
+color:#CCCCCC;
+
+margin-bottom:28px;
+
+}
+
+.yt-buttons{
+
+display:flex;
+flex-wrap:wrap;
+gap:14px;
+
+}
+
+.yt-preview{
+
+height:100%;
+
+min-height:260px;
+
+display:flex;
+flex-direction:column;
+
+justify-content:center;
+align-items:center;
+
+background:rgba(255,255,255,.04);
+
+border:1px solid rgba(255,255,255,.08);
+
+border-radius:24px;
+
+backdrop-filter:blur(20px);
+
+text-align:center;
+
+}
+
+.yt-play-icon{
+
+width:90px;
+height:90px;
+
+border-radius:50%;
+
+display:flex;
+align-items:center;
+justify-content:center;
+
+font-size:36px;
+
+background:#FF0000;
+
+color:white;
+
+margin-bottom:20px;
+
+box-shadow:0 0 30px rgba(255,0,0,.35);
+
+}
+
+.yt-preview-text p{
+
+font-size:18px;
+font-weight:700;
+
+margin-bottom:8px;
+
+}
+
+.yt-preview-text span{
+
+color:#AAAAAA;
+
+font-size:14px;
+
+}
+
+/* Playlist */
+
+.playlist-card{
+
+margin-top:40px;
+
+padding:28px;
+
+background:#151515;
+
+border-radius:24px;
+
+border:1px solid rgba(255,255,255,.08);
+
+}
+
+.playlist-top{
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+flex-wrap:wrap;
+
+margin-bottom:20px;
+
+}
+
+.playlist-top h3{
+
+color:#00EAFF;
+
+}
+
+.playlist-top span{
+
+font-size:13px;
+color:#AAAAAA;
+
+}
+
+.playlist-frame{
+
+position:relative;
+
+padding-top:56.25%;
+
+border-radius:20px;
+
+overflow:hidden;
+
+background:#000;
+
+}
+
+.playlist-frame iframe{
+
+position:absolute;
+inset:0;
+
+width:100%;
+height:100%;
+
+border:none;
+
+}
+
+/* Search */
+
+.video-search-box{
+
+display:flex;
+align-items:center;
+
+gap:15px;
+
+padding:18px 22px;
+
+margin-top:35px;
+
+background:#121212;
+
+border-radius:50px;
+
+border:1px solid rgba(0,234,255,.15);
+
+}
+
+.search-icon{
+
+font-size:22px;
+color:#00EAFF;
+
+}
+
+.video-search-box input{
+
+background:none;
+
+border:none;
+
+outline:none;
+
+width:100%;
+
+color:white;
+
+font-size:16px;
+
+}
+
+/* Filters */
+
+.tool-filter-bar{
+
+display:flex;
+gap:12px;
+flex-wrap:wrap;
+
+margin-top:30px;
+
+}
+
+.tool-filter{
+
+padding:10px 18px;
+
+border-radius:30px;
+
+background:#1B1B1B;
+
+border:1px solid rgba(255,255,255,.08);
+
+color:#DDD;
+
+cursor:pointer;
+
+transition:.3s;
+
+font-weight:600;
+
+}
+
+.tool-filter:hover{
+
+background:#00EAFF22;
+
+color:#00EAFF;
+
+}
+
+.tool-filter.active{
+
+background:#00EAFF;
+
+color:#000;
+
+}
+
+/* Category Strip */
+
+.category-strip{
+
+display:flex;
+gap:14px;
+
+overflow-x:auto;
+
+padding:18px 0;
+
+margin-top:28px;
+
+}
+
+.category-strip::-webkit-scrollbar{
+height:5px;
+}
+
+.category-strip::-webkit-scrollbar-thumb{
+background:#00EAFF;
+border-radius:20px;
+}
+
+.cat-chip{
+
+flex:0 0 auto;
+
+padding:10px 18px;
+
+border-radius:30px;
+
+background:#171717;
+
+border:1px solid rgba(255,255,255,.08);
+
+font-size:13px;
+
+color:#BFBFBF;
+
+}
+
+.cat-chip:hover{
+
+background:#00EAFF22;
+
+color:#00EAFF;
+
+border-color:#00EAFF55;
+
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.yt-featured{
+
+grid-template-columns:1fr;
+
+padding:28px;
+
+}
+
+.yt-left h3{
+
+font-size:25px;
+
+}
+
+.playlist-top{
+
+gap:12px;
+
+}
+
+.video-search-box{
+
+padding:16px 20px;
+
+}
+
+}
+
+<!-- =========================================================
+ VIDEO TUTORIAL LIBRARY
+ MODULE 01 — PART 4A-2
+========================================================= -->
+
+<section class="mgs-section" id="videolibrary">
+
+<h2 class="section-title">📚 AI Video Tutorial Library</h2>
+<p class="section-sub">Browse tutorials by AI tool and topic.</p>
+
+<div class="video-grid">
+
+  <!-- ChatGPT -->
+  <div class="video-card" data-tool="chatgpt" data-search="chatgpt prompt basics portrait">
+    <img src="YOUR_CHATGPT_THUMB.webp" alt="ChatGPT Tutorial">
+    <div class="video-info">
+      <span class="video-tag">ChatGPT</span>
+      <h3>Prompt Basics in ChatGPT</h3>
+      <p>Generate realistic AI images professionally.</p>
+    </div>
+  </div>
+
+  <!-- Leonardo -->
+  <div class="video-card" data-tool="leonardo" data-search="leonardo ai portrait cinematic">
+    <img src="YOUR_LEONARDO_THUMB.webp" alt="Leonardo AI Tutorial">
+    <div class="video-info">
+      <span class="video-tag">Leonardo AI</span>
+      <h3>Leonardo Portrait Masterclass</h3>
+      <p>Use cinematic prompts and presets.</p>
+    </div>
+  </div>
+
+  <!-- Camera -->
+  <div class="video-card" data-tool="camera" data-search="camera eye level low angle dutch">
+    <img src="YOUR_CAMERA_THUMB.webp" alt="Camera Tutorial">
+    <div class="video-info">
+      <span class="video-tag">Camera</span>
+      <h3>Camera Angles Explained</h3>
+      <p>Eye level, low angle, Dutch angle and more.</p>
+    </div>
+  </div>
+
+  <!-- Lighting -->
+  <div class="video-card" data-tool="lighting" data-search="lighting golden hour rembrandt butterfly">
+    <img src="YOUR_LIGHTING_THUMB.webp" alt="Lighting Tutorial">
+    <div class="video-info">
+      <span class="video-tag">Lighting</span>
+      <h3>Golden Hour & Rembrandt Lighting</h3>
+      <p>Create cinematic portraits with light.</p>
+    </div>
+  </div>
+
+  <!-- Midjourney -->
+  <div class="video-card" data-tool="midjourney" data-search="midjourney cinematic art">
+    <img src="YOUR_MJ_THUMB.webp" alt="Midjourney Tutorial">
+    <div class="video-info">
+      <span class="video-tag">Midjourney</span>
+      <h3>Midjourney Cinematic Prompt</h3>
+      <p>Create artistic high-quality visuals.</p>
+    </div>
+  </div>
+
+  <!-- Video AI -->
+  <div class="video-card" data-tool="videoai" data-search="video ai motion fps camera movement">
+    <img src="YOUR_VIDEOAI_THUMB.webp" alt="Video AI Tutorial">
+    <div class="video-info">
+      <span class="video-tag">Video AI</span>
+      <h3>Cinematic Video Prompt Guide</h3>
+      <p>FPS, motion, zoom, pan, dolly and more.</p>
+    </div>
+  </div>
+
+</div>
+
+</section>
+
+/* ===== VIDEO LIBRARY ===== */
+
+.video-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:24px;
+margin-top:30px;
+}
+
+.video-card{
+background:#161616;
+border-radius:20px;
+overflow:hidden;
+border:1px solid rgba(255,255,255,.08);
+transition:.3s;
+}
+
+.video-card:hover{
+transform:translateY(-6px);
+border-color:#00EAFF;
+box-shadow:0 15px 30px rgba(0,234,255,.15);
+}
+
+.video-card img{
+width:100%;
+aspect-ratio:16/9;
+object-fit:cover;
+display:block;
+}
+
+.video-info{
+padding:18px;
+}
+
+.video-tag{
+display:inline-block;
+padding:5px 12px;
+background:#00EAFF22;
+color:#00EAFF;
+border-radius:20px;
+font-size:12px;
+font-weight:700;
+margin-bottom:10px;
+}
+
+.video-info h3{
+font-size:18px;
+margin-bottom:10px;
+color:#fff;
+}
+
+.video-info p{
+font-size:14px;
+color:#bdbdbd;
+}
+
+<script>
+
+/* ===== VIDEO SEARCH ===== */
+
+const videoSearch=document.getElementById("videoSearch");
+const videoCards=document.querySelectorAll(".video-card");
+
+if(videoSearch){
+videoSearch.addEventListener("keyup",function(){
+const value=this.value.toLowerCase();
+
+videoCards.forEach(card=>{
+const text=card.dataset.search.toLowerCase();
+card.style.display=text.includes(value) ? "block":"none";
+});
+});
+}
+
+/* ===== TOOL FILTER ===== */
+
+document.querySelectorAll(".tool-filter").forEach(btn=>{
+
+btn.addEventListener("click",()=>{
+
+document.querySelectorAll(".tool-filter")
+.forEach(b=>b.classList.remove("active"));
+
+btn.classList.add("active");
+
+const tool=btn.dataset.tool;
+
+videoCards.forEach(card=>{
+
+if(tool==="all" || card.dataset.tool===tool){
+card.style.display="block";
+}else{
+card.style.display="none";
+}
+
+});
+
+});
+
+});
+
+</script>
+
+<!-- =========================================================
+ MGS AI ACADEMY — FEATURED TUTORIALS (PART 4B)
+========================================================= -->
+
+<section class="mgs-section" id="featured-tutorials">
+
+<div class="mgs-heading">
+  <span class="heading-badge">FEATURED TUTORIALS</span>
+
+  <h2 class="section-title">
+    ⭐ Featured AI Tutorials
+  </h2>
+
+  <p class="section-sub">
+    Start with the most important tutorials recommended by Motion Graphics Studio.
+  </p>
+</div>
+
+<div class="featured-grid">
+
+  <div class="featured-card">
+    <img src="YOUR_FEATURED1.webp" alt="Prompt Basics">
+    <div class="featured-info">
+      <span class="video-tag">Beginner</span>
+      <h3>Prompt Basics (Start Here)</h3>
+      <p>Understand Prompt + Negative Prompt + Settings.</p>
+      <a href="#prompts" class="mgs-btn btn-primary">Start Tutorial</a>
+    </div>
+  </div>
+
+  <div class="featured-card">
+    <img src="YOUR_FEATURED2.webp" alt="Camera Masterclass">
+    <div class="featured-info">
+      <span class="video-tag">Camera</span>
+      <h3>Camera Masterclass</h3>
+      <p>Learn Angles, Shots, Motion and Lens professionally.</p>
+      <a href="#camera" class="mgs-btn btn-primary">Open Camera Guide</a>
+    </div>
+  </div>
+
+</div>
+
+</section>
+
+<section class="mgs-section" id="continue">
+
+<div class="mgs-heading">
+  <span class="heading-badge">CONTINUE LEARNING</span>
+
+  <h2 class="section-title">
+    ▶ Continue Watching
+  </h2>
+</div>
+
+<div class="continue-grid">
+
+  <div class="continue-card">
+    <span class="video-tag">Portrait</span>
+    <h3>Portrait Background Blur Tutorial</h3>
+    <p>5 Minute Tutorial</p>
+  </div>
+
+  <div class="continue-card">
+    <span class="video-tag">Lighting</span>
+    <h3>Golden Hour Portrait Lighting</h3>
+    <p>8 Minute Tutorial</p>
+  </div>
+
+  <div class="continue-card">
+    <span class="video-tag">Video AI</span>
+    <h3>Cinematic Camera Motion</h3>
+    <p>10 Minute Tutorial</p>
+  </div>
+
+</div>
+
+</section>
+
+<section class="mgs-section" id="playlist-categories">
+
+<div class="mgs-heading">
+  <span class="heading-badge">PLAYLISTS</span>
+
+  <h2 class="section-title">
+    📂 AI Academy Playlists
+  </h2>
+</div>
+
+<div class="playlist-grid">
+
+  <div class="playlist-item">🧠 Prompt Basics Playlist</div>
+
+  <div class="playlist-item">📷 Camera Masterclass Playlist</div>
+
+  <div class="playlist-item">💡 Lighting Masterclass Playlist</div>
+
+  <div class="playlist-item">🎯 Composition Playlist</div>
+
+  <div class="playlist-item">🖼 Image Generator AI Playlist</div>
+
+  <div class="playlist-item">🎬 Video Generator AI Playlist</div>
+
+  <div class="playlist-item">💍 Wedding Editing Playlist</div>
+
+  <div class="playlist-item">🖌 Motion Graphics Playlist</div>
+
+</div>
+
+</section>
+
+/* ===== PART 4B ===== */
+
+.featured-grid,
+.continue-grid,
+.playlist-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:24px;
+margin-top:30px;
+}
+
+.featured-card,
+.continue-card,
+.playlist-item{
+background:#161616;
+border-radius:20px;
+border:1px solid rgba(255,255,255,.08);
+overflow:hidden;
+padding:20px;
+transition:.3s;
+}
+
+.featured-card:hover,
+.continue-card:hover,
+.playlist-item:hover{
+transform:translateY(-6px);
+border-color:#00EAFF;
+box-shadow:0 15px 30px rgba(0,234,255,.15);
+}
+
+.featured-card img{
+width:100%;
+aspect-ratio:16/9;
+object-fit:cover;
+border-radius:14px;
+margin-bottom:15px;
+}
+
+.featured-info h3,
+.continue-card h3{
+margin:10px 0;
+color:#fff;
+}
+
+.playlist-item{
+text-align:center;
+font-weight:700;
+color:#00EAFF;
+}
+
+<!-- =========================================================
+ MGS AI ACADEMY — SHOT SIZE MASTERCLASS
+ MODULE 02 — PART 2
+========================================================= -->
+
+<section class="mgs-section" id="shots">
+
+<div class="mgs-heading">
+  <span class="heading-badge">SHOT SIZE MASTERCLASS</span>
+
+  <h2 class="section-title">
+    🎬 Camera Shot Sizes Explained
+  </h2>
+
+  <p class="section-sub">
+    Learn which camera shot to use for portraits, reels, films and AI prompts.
+  </p>
+</div>
+
+<div class="academy-grid">
+
+  <!-- Extreme Close Up -->
+  <div class="academy-card">
+    <img src="YOUR_ECU.webp" alt="Extreme Close Up">
+    <h3>Extreme Close Up (ECU)</h3>
+    <p>Focus on eyes, lips or tiny details.</p>
+
+    <div class="prompt-box">
+      <button class="copy-btn" data-copy="ecuPrompt">📋 Copy Prompt</button>
+      <textarea id="ecuPrompt" readonly>Extreme close-up portrait, macro skin details, sharp eyes, cinematic lighting, ultra realistic.</textarea>
+    </div>
+  </div>
+
+  <!-- Close Up -->
+  <div class="academy-card">
+    <img src="YOUR_CU.webp" alt="Close Up">
+    <h3>Close Up (CU)</h3>
+    <p>Best for face expressions and thumbnails.</p>
+
+    <div class="prompt-box">
+      <button class="copy-btn" data-copy="cuPrompt">📋 Copy Prompt</button>
+      <textarea id="cuPrompt" readonly>Close-up portrait, eye level, DSLR photography, natural skin texture, HDR.</textarea>
+    </div>
+  </div>
+
+  <!-- Medium Shot -->
+  <div class="academy-card">
+    <img src="YOUR_MS.webp" alt="Medium Shot">
+    <h3>Medium Shot (MS)</h3>
+    <p>Waist-up framing for interviews and tutorials.</p>
+
+    <div class="prompt-box">
+      <button class="copy-btn" data-copy="msPrompt">📋 Copy Prompt</button>
+      <textarea id="msPrompt" readonly>Medium shot portrait, 50mm lens, soft lighting, cinematic composition.</textarea>
+    </div>
+  </div>
+
+  <!-- Full Shot -->
+  <div class="academy-card">
+    <img src="YOUR_FS.webp" alt="Full Shot">
+    <h3>Full Shot</h3>
+    <p>Show the complete body and environment.</p>
+
+    <div class="prompt-box">
+      <button class="copy-btn" data-copy="fsPrompt">📋 Copy Prompt</button>
+      <textarea id="fsPrompt" readonly>Full body portrait, standing pose, natural outdoor lighting, ultra realistic.</textarea>
+    </div>
+  </div>
+
+  <!-- Long Shot -->
+  <div class="academy-card">
+    <img src="YOUR_LS.webp" alt="Long Shot">
+    <h3>Long Shot</h3>
+    <p>Subject with surrounding environment.</p>
+
+    <div class="prompt-box">
+      <button class="copy-btn" data-copy="lsPrompt">📋 Copy Prompt</button>
+      <textarea id="lsPrompt" readonly>Long shot cinematic landscape portrait, golden hour, wide composition.</textarea>
+    </div>
+  </div>
+
+  <!-- Two Shot -->
+  <div class="academy-card">
+    <img src="YOUR_TS.webp" alt="Two Shot">
+    <h3>Two Shot</h3>
+    <p>Perfect for couples and conversations.</p>
+
+    <div class="prompt-box">
+      <button class="copy-btn" data-copy="tsPrompt">📋 Copy Prompt</button>
+      <textarea id="tsPrompt" readonly>Two-shot portrait, Indian wedding couple, romantic cinematic lighting, DSLR photography.</textarea>
+    </div>
+  </div>
+
+</div>
+
+</section>
+
+/* ===== SHOT SIZE CARDS ===== */
+
+.academy-card img{
+width:100%;
+aspect-ratio:4/5;
+object-fit:cover;
+border-radius:16px;
+margin-bottom:15px;
+}
+
+.academy-card textarea{
+width:100%;
+height:90px;
+background:#0d0d0d;
+color:#fff;
+border:none;
+padding:12px;
+border-radius:10px;
+resize:none;
+margin-top:10px;
+font-size:13px;
+}
+
+<script>
+
+/* ===== COPY PROMPT BUTTON ===== */
+
+document.querySelectorAll(".copy-btn").forEach(btn=>{
+
+btn.addEventListener("click",()=>{
+
+const text=document.getElementById(btn.dataset.copy).value;
+
+navigator.clipboard.writeText(text);
+
+const old=btn.innerHTML;
+
+btn.innerHTML="✅ Copied";
+
+setTimeout(()=>{
+btn.innerHTML=old;
+},1500);
+
+});
+
+});
+
+</script>
+
+<!-- =========================================================
+ MGS AI ACADEMY — CAMERA MOTION MASTERCLASS
+ MODULE 02 — PART 3
+========================================================= -->
+
+<section class="mgs-section" id="camera-motion">
+
+<div class="mgs-heading">
+  <span class="heading-badge">CAMERA MOTION MASTERCLASS</span>
+
+  <h2 class="section-title">🎥 Professional Camera Motions</h2>
+
+  <p class="section-sub">
+    Learn cinematic camera movements for AI image and video generation.
+  </p>
+</div>
+
+<div class="academy-grid">
+
+  <!-- PAN -->
+  <div class="academy-card">
+    <img src="PAN_MOTION.webp" alt="Pan Camera Motion">
+    <h3>Pan</h3>
+    <p>Camera moves left or right.</p>
+    <div class="prompt-box">
+      <button class="copy-btn" data-copy="panPrompt">📋 Copy Prompt</button>
+      <textarea id="panPrompt" readonly>Slow cinematic pan camera movement, landscape reveal, smooth motion, 24fps.</textarea>
+    </div>
+  </div>
+
+  <!-- TILT -->
+  <div class="academy-card">
+    <img src="TILT_MOTION.webp" alt="Tilt Camera Motion">
+    <h3>Tilt</h3>
+    <p>Camera moves up or down.</p>
+    <div class="prompt-box">
+      <button class="copy-btn" data-copy="tiltPrompt">📋 Copy Prompt</button>
+      <textarea id="tiltPrompt" readonly>Slow tilt up camera movement, dramatic reveal, cinematic lighting.</textarea>
+    </div>
+  </div>
+
+  <!-- ZOOM -->
+  <div class="academy-card">
+    <img src="ZOOM_MOTION.webp" alt="Zoom Camera Motion">
+    <h3>Zoom In / Out</h3>
+    <p>Camera zooms toward or away from subject.</p>
+    <div class="prompt-box">
+      <button class="copy-btn" data-copy="zoomPrompt">📋 Copy Prompt</button>
+      <textarea id="zoomPrompt" readonly>Smooth zoom in toward subject, shallow depth of field, cinematic portrait.</textarea>
+    </div>
+  </div>
+
+  <!-- DOLLY -->
+  <div class="academy-card">
+    <img src="DOLLY_MOTION.webp" alt="Dolly Camera Motion">
+    <h3>Dolly</h3>
+    <p>Camera physically moves forward/backward.</p>
+    <div class="prompt-box">
+      <button class="copy-btn" data-copy="dollyPrompt">📋 Copy Prompt</button>
+      <textarea id="dollyPrompt" readonly>Dolly in cinematic movement, realistic motion blur, film look.</textarea>
+    </div>
+  </div>
+
+  <!-- ORBIT -->
+  <div class="academy-card">
+    <img src="ORBIT_MOTION.webp" alt="Orbit Camera Motion">
+    <h3>Orbit (360°)</h3>
+    <p>Camera circles around the subject.</p>
+    <div class="prompt-box">
+      <button class="copy-btn" data-copy="orbitPrompt">📋 Copy Prompt</button>
+      <textarea id="orbitPrompt" readonly>360-degree orbit camera around subject, cinematic lighting, smooth gimbal.</textarea>
+    </div>
+  </div>
+
+  <!-- CRANE -->
+  <div class="academy-card">
+    <img src="CRANE_MOTION.webp" alt="Crane Camera Motion">
+    <h3>Crane</h3>
+    <p>Camera rises or descends dramatically.</p>
+    <div class="prompt-box">
+      <button class="copy-btn" data-copy="cranePrompt">📋 Copy Prompt</button>
+      <textarea id="cranePrompt" readonly>Crane shot rising above subject, epic cinematic reveal, golden hour.</textarea>
+    </div>
+  </div>
+
+  <!-- TRACKING -->
+  <div class="academy-card">
+    <img src="TRACKING_MOTION.webp" alt="Tracking Camera Motion">
+    <h3>Tracking</h3>
+    <p>Camera follows a moving subject.</p>
+    <div class="prompt-box">
+      <button class="copy-btn" data-copy="trackingPrompt">📋 Copy Prompt</button>
+      <textarea id="trackingPrompt" readonly>Tracking shot following runner, handheld cinematic realism, motion blur.</textarea>
+    </div>
+  </div>
+
+  <!-- HANDHELD -->
+  <div class="academy-card">
+    <img src="HANDHELD_MOTION.webp" alt="Handheld Camera Motion">
+    <h3>Handheld</h3>
+    <p>Natural realistic camera shake.</p>
+    <div class="prompt-box">
+      <button class="copy-btn" data-copy="handheldPrompt">📋 Copy Prompt</button>
+      <textarea id="handheldPrompt" readonly>Handheld camera movement, documentary style, realistic micro shake.</textarea>
+    </div>
+  </div>
+
+  <!-- GIMBAL -->
+  <div class="academy-card">
+    <img src="GIMBAL_MOTION.webp" alt="Gimbal Camera Motion">
+    <h3>Gimbal</h3>
+    <p>Ultra smooth stabilized movement.</p>
+    <div class="prompt-box">
+      <button class="copy-btn" data-copy="gimbalPrompt">📋 Copy Prompt</button>
+      <textarea id="gimbalPrompt" readonly>Smooth gimbal tracking shot, cinematic stabilization, ultra HD.</textarea>
+    </div>
+  </div>
+
+  <!-- PUSH IN -->
+  <div class="academy-card">
+    <img src="PUSHIN_MOTION.webp" alt="Push In Camera Motion">
+    <h3>Push In</h3>
+    <p>Camera slowly moves closer for emotional impact.</p>
+    <div class="prompt-box">
+      <button class="copy-btn" data-copy="pushPrompt">📋 Copy Prompt</button>
+      <textarea id="pushPrompt" readonly>Slow push-in camera movement toward face, emotional cinematic portrait.</textarea>
+    </div>
+  </div>
+
+</div>
+
+</section>
+
+/* ===== CAMERA MOTION ===== */
+
+#camera-motion .academy-card{
+border-left:4px solid #00EAFF;
+}
+
+#camera-motion .academy-card h3{
+color:#00EAFF;
+}
+
+#camera-motion .academy-card p{
+color:#bdbdbd;
+font-size:14px;
+}
+
+<!-- =========================================================
+ MGS AI ACADEMY — LIGHTING MASTERCLASS
+ MODULE 03 — PART 1
+========================================================= -->
+
+<section class="mgs-section" id="lighting-masterclass">
+
+  <div class="mgs-heading">
+    <span class="heading-badge">LIGHTING MASTERCLASS</span>
+
+    <h2 class="section-title">
+      💡 Professional Lighting Guide for AI Images & Videos
+    </h2>
+
+    <p class="section-sub">
+      Learn cinematic lighting styles used in photography, filmmaking and AI image generation.
+    </p>
+  </div>
+
+  <div class="lighting-grid">
+
+    <!-- Golden Hour -->
+    <div class="lighting-card">
+
+      <img src="GOLDEN_HOUR.webp" alt="Golden Hour Lighting">
+
+      <div class="lighting-content">
+
+        <span class="lighting-tag">Portrait Favorite</span>
+
+        <h3>🌅 Golden Hour Lighting</h3>
+
+        <p>
+          Warm sunlight during sunrise or sunset creates soft cinematic portraits.
+        </p>
+
+        <div class="prompt-box">
+
+          <button class="copy-btn" data-copy="goldenPrompt">
+            📋 Copy Prompt
+          </button>
+
+          <textarea id="goldenPrompt" readonly>
+Golden hour portrait, warm sunset light, soft rim light, cinematic photography, natural skin texture, ultra realistic.
+          </textarea>
+
+        </div>
+
+        <ul class="lighting-list">
+          <li>✔ Wedding Portraits</li>
+          <li>✔ Outdoor Couple Photos</li>
+          <li>✔ Instagram Reels</li>
+        </ul>
+
+      </div>
+
+    </div>
+
+    <!-- Rembrandt -->
+    <div class="lighting-card">
+
+      <img src="REMBRANDT.webp" alt="Rembrandt Lighting">
+
+      <div class="lighting-content">
+
+        <span class="lighting-tag">Professional Studio</span>
+
+        <h3>🎭 Rembrandt Lighting</h3>
+
+        <p>
+          One side of the face is illuminated with a triangle of light on the opposite cheek.
+        </p>
+
+        <div class="prompt-box">
+
+          <button class="copy-btn" data-copy="rembrandtPrompt">
+            📋 Copy Prompt
+          </button>
+
+          <textarea id="rembrandtPrompt" readonly>
+Rembrandt lighting portrait, dramatic studio lighting, cinematic shadows, realistic face texture, DSLR photography.
+          </textarea>
+
+        </div>
+
+        <ul class="lighting-list">
+          <li>✔ Fashion Portrait</li>
+          <li>✔ Business Headshots</li>
+          <li>✔ Cinematic Character Posters</li>
+        </ul>
+
+      </div>
+
+    </div>
+
+    <!-- Butterfly -->
+    <div class="lighting-card">
+
+      <img src="BUTTERFLY.webp" alt="Butterfly Lighting">
+
+      <div class="lighting-content">
+
+        <span class="lighting-tag">Beauty Lighting</span>
+
+        <h3>🦋 Butterfly Lighting</h3>
+
+        <p>
+          Light is placed above the subject creating a butterfly-shaped shadow under the nose.
+        </p>
+
+        <div class="prompt-box">
+
+          <button class="copy-btn" data-copy="butterflyPrompt">
+            📋 Copy Prompt
+          </button>
+
+          <textarea id="butterflyPrompt" readonly>
+Butterfly lighting beauty portrait, glamorous face light, smooth skin, fashion photography, ultra HD.
+          </textarea>
+
+        </div>
+
+        <ul class="lighting-list">
+          <li>✔ Beauty Portraits</li>
+          <li>✔ Makeup Photography</li>
+          <li>✔ Female Portraits</li>
+        </ul>
+
+      </div>
+
+    </div>
+
+    <!-- Split -->
+    <div class="lighting-card">
+
+      <img src="SPLIT.webp" alt="Split Lighting">
+
+      <div class="lighting-content">
+
+        <span class="lighting-tag">Drama Lighting</span>
+
+        <h3>⚫ Split Lighting</h3>
+
+        <p>
+          Half of the face is bright while the other half remains dark.
+        </p>
+
+        <div class="prompt-box">
+
+          <button class="copy-btn" data-copy="splitPrompt">
+            📋 Copy Prompt
+          </button>
+
+          <textarea id="splitPrompt" readonly>
+Split lighting portrait, dark cinematic shadows, dramatic contrast, realistic skin details, film look.
+          </textarea>
+
+        </div>
+
+        <ul class="lighting-list">
+          <li>✔ Thriller Posters</li>
+          <li>✔ Hero Portraits</li>
+          <li>✔ Music Album Covers</li>
+        </ul>
+
+      </div>
+
+    </div>
+
+    <!-- Loop -->
+    <div class="lighting-card">
+
+      <img src="LOOP.webp" alt="Loop Lighting">
+
+      <div class="lighting-content">
+
+        <span class="lighting-tag">Everyday Portrait</span>
+
+        <h3>🔄 Loop Lighting</h3>
+
+        <p>
+          Soft shadow appears beside the nose creating a natural portrait look.
+        </p>
+
+        <div class="prompt-box">
+
+          <button class="copy-btn" data-copy="loopPrompt">
+            📋 Copy Prompt
+          </button>
+
+          <textarea id="loopPrompt" readonly>
+Loop lighting portrait, soft studio light, realistic DSLR portrait, natural skin texture.
+          </textarea>
+
+        </div>
+
+        <ul class="lighting-list">
+          <li>✔ Professional Portrait</li>
+          <li>✔ Corporate Photos</li>
+          <li>✔ AI Headshots</li>
+        </ul>
+
+      </div>
+
+    </div>
+
+    <!-- Softbox -->
+    <div class="lighting-card">
+
+      <img src="SOFTBOX.webp" alt="Softbox Lighting">
+
+      <div class="lighting-content">
+
+        <span class="lighting-tag">Studio Lighting</span>
+
+        <h3>📦 Softbox Lighting</h3>
+
+        <p>
+          Soft even light with minimal harsh shadows.
+        </p>
+
+        <div class="prompt-box">
+
+          <button class="copy-btn" data-copy="softboxPrompt">
+            📋 Copy Prompt
+          </button>
+
+          <textarea id="softboxPrompt" readonly>
+Softbox studio lighting, clean white background, ultra realistic product photography, HDR.
+          </textarea>
+
+        </div>
+
+        <ul class="lighting-list">
+          <li>✔ Product Photos</li>
+          <li>✔ E-commerce Images</li>
+          <li>✔ Portrait Studio</li>
+        </ul>
+
+      </div>
+
+    </div>
+
+    <!-- Rim Light -->
+    <div class="lighting-card">
+
+      <img src="RIM_LIGHT.webp" alt="Rim Lighting">
+
+      <div class="lighting-content">
+
+        <span class="lighting-tag">Cinematic</span>
+
+        <h3>🌟 Rim Lighting</h3>
+
+        <p>
+          Light comes from behind creating a glowing edge around the subject.
+        </p>
+
+        <div class="prompt-box">
+
+          <button class="copy-btn" data-copy="rimPrompt">
+            📋 Copy Prompt
+          </button>
+
+          <textarea id="rimPrompt" readonly>
+Cinematic rim lighting portrait, glowing hair light, volumetric atmosphere, HDR portrait.
+          </textarea>
+
+        </div>
+
+        <ul class="lighting-list">
+          <li>✔ Hero Posters</li>
+          <li>✔ Fashion Portrait</li>
+          <li>✔ AI Cinematic Videos</li>
+        </ul>
+
+      </div>
+
+    </div>
+
+    <!-- Neon -->
+    <div class="lighting-card">
+
+      <img src="NEON.webp" alt="Neon Lighting">
+
+      <div class="lighting-content">
+
+        <span class="lighting-tag">Cyberpunk Style</span>
+
+        <h3>💜 Neon Lighting</h3>
+
+        <p>
+          Blue and pink neon lighting creates futuristic cinematic scenes.
+        </p>
+
+        <div class="prompt-box">
+
+          <button class="copy-btn" data-copy="neonPrompt">
+            📋 Copy Prompt
+          </button>
+
+          <textarea id="neonPrompt" readonly>
+Cyberpunk neon lighting portrait, blue pink glow, cinematic night photography, futuristic atmosphere.
+          </textarea>
+
+        </div>
+
+        <ul class="lighting-list">
+          <li>✔ Gaming Posters</li>
+          <li>✔ Motion Graphics</li>
+          <li>✔ AI Album Covers</li>
+        </ul>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+/* =========================================================
+ MODULE 03 — LIGHTING MASTERCLASS
+========================================================= */
+
+.lighting-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:26px;
+margin-top:35px;
+}
+
+.lighting-card{
+background:#161616;
+border:1px solid rgba(255,255,255,.08);
+border-radius:22px;
+overflow:hidden;
+transition:.35s;
+}
+
+.lighting-card:hover{
+transform:translateY(-8px);
+border-color:#00EAFF;
+box-shadow:0 15px 35px rgba(0,234,255,.15);
+}
+
+.lighting-card img{
+width:100%;
+aspect-ratio:4/5;
+object-fit:cover;
+display:block;
+}
+
+.lighting-content{
+padding:22px;
+}
+
+.lighting-tag{
+display:inline-block;
+padding:6px 14px;
+border-radius:30px;
+background:#00EAFF22;
+color:#00EAFF;
+font-size:12px;
+font-weight:700;
+margin-bottom:12px;
+}
+
+.lighting-content h3{
+margin-bottom:12px;
+font-size:22px;
+color:#ffffff;
+}
+
+.lighting-content p{
+color:#bdbdbd;
+font-size:14px;
+margin-bottom:18px;
+line-height:1.7;
+}
+
+.lighting-list{
+margin-top:18px;
+padding-left:18px;
+color:#9FE7FF;
+}
+
+.lighting-list li{
+margin-bottom:8px;
+font-size:14px;
+}
+
+@media(max-width:768px){
+
+.lighting-grid{
+grid-template-columns:1fr;
+}
+
+.lighting-content{
+padding:18px;
+}
+
+}
+
+<script>
+
+/* ==========================================
+ MGS COPY PROMPT SYSTEM
+========================================== */
+
+document.querySelectorAll(".copy-btn").forEach(button=>{
+
+button.addEventListener("click",()=>{
+
+const text=document.getElementById(button.dataset.copy).value;
+
+navigator.clipboard.writeText(text);
+
+const oldText=button.innerHTML;
+
+button.innerHTML="✅ Prompt Copied";
+
+setTimeout(()=>{
+button.innerHTML=oldText;
+},1800);
+
+});
+
+});
+
+</script>
+
+<!-- =========================================================
+ MGS AI ACADEMY — COMPOSITION MASTERCLASS
+ MODULE 03 — PART 2
+========================================================= -->
+
+<section class="mgs-section" id="composition-masterclass">
+
+<div class="mgs-heading">
+<span class="heading-badge">COMPOSITION MASTERCLASS</span>
+
+<h2 class="section-title">
+🎯 Professional Composition Guide for AI Images
+</h2>
+
+<p class="section-sub">
+Learn how photographers and filmmakers compose images to create cinematic visuals.
+</p>
+
+</div>
+
+<div class="composition-grid">
+
+<!-- Rule of Thirds -->
+
+<div class="composition-card">
+
+<img src="RULE_OF_THIRDS.webp" alt="Rule of Thirds Composition">
+
+<div class="composition-content">
+
+<span class="composition-tag">Most Important</span>
+
+<h3>Rule of Thirds</h3>
+
+<p>
+Place the subject on one of the four intersection points instead of the center.
+</p>
+
+<div class="prompt-box">
+<button class="copy-btn" data-copy="thirdsPrompt">📋 Copy Prompt</button>
+
+<textarea id="thirdsPrompt" readonly>
+Portrait using rule of thirds composition, cinematic DSLR photography, eye level, golden hour, shallow depth of field.
+</textarea>
+
+</div>
+
+<ul class="composition-list">
+<li>✔ Portrait Photography</li>
+<li>✔ Wedding Photography</li>
+<li>✔ AI Thumbnails</li>
+</ul>
+
+</div>
+
+</div>
+
+<!-- Leading Lines -->
+
+<div class="composition-card">
+
+<img src="LEADING_LINES.webp" alt="Leading Lines">
+
+<div class="composition-content">
+
+<span class="composition-tag">Cinematic</span>
+
+<h3>Leading Lines</h3>
+
+<p>
+Roads, bridges, buildings and shadows guide the viewer's eyes toward the subject.
+</p>
+
+<div class="prompt-box">
+<button class="copy-btn" data-copy="linesPrompt">📋 Copy Prompt</button>
+
+<textarea id="linesPrompt" readonly>
+Leading lines composition, cinematic road perspective, ultra realistic landscape, dramatic sky.
+</textarea>
+
+</div>
+
+<ul class="composition-list">
+<li>✔ Street Photography</li>
+<li>✔ Architecture</li>
+<li>✔ Travel Reels</li>
+</ul>
+
+</div>
+
+</div>
+
+<!-- Symmetry -->
+
+<div class="composition-card">
+
+<img src="SYMMETRY.webp" alt="Symmetry Composition">
+
+<div class="composition-content">
+
+<span class="composition-tag">Premium Look</span>
+
+<h3>Symmetry</h3>
+
+<p>
+Create balance by placing identical visual elements on both sides.
+</p>
+
+<div class="prompt-box">
+<button class="copy-btn" data-copy="symmetryPrompt">📋 Copy Prompt</button>
+
+<textarea id="symmetryPrompt" readonly>
+Perfect symmetrical composition, luxury architecture, cinematic photography, ultra HD.
+</textarea>
+
+</div>
+
+<ul class="composition-list">
+<li>✔ Buildings</li>
+<li>✔ Luxury Posters</li>
+<li>✔ Product Photos</li>
+</ul>
+
+</div>
+
+</div>
+
+<!-- Framing -->
+
+<div class="composition-card">
+
+<img src="FRAMING.webp" alt="Natural Framing">
+
+<div class="composition-content">
+
+<span class="composition-tag">Creative Portrait</span>
+
+<h3>Natural Framing</h3>
+
+<p>
+Use windows, doors, trees or arches to naturally frame the subject.
+</p>
+
+<div class="prompt-box">
+<button class="copy-btn" data-copy="framingPrompt">📋 Copy Prompt</button>
+
+<textarea id="framingPrompt" readonly>
+Portrait framed by archway, cinematic natural framing, golden light, realistic photography.
+</textarea>
+
+</div>
+
+<ul class="composition-list">
+<li>✔ Portraits</li>
+<li>✔ Wedding Photos</li>
+<li>✔ Storytelling Images</li>
+</ul>
+
+</div>
+
+</div>
+
+<!-- Negative Space -->
+
+<div class="composition-card">
+
+<img src="NEGATIVE_SPACE.webp" alt="Negative Space">
+
+<div class="composition-content">
+
+<span class="composition-tag">Minimalist</span>
+
+<h3>Negative Space</h3>
+
+<p>
+Leave empty space around the subject to create a clean premium look.
+</p>
+
+<div class="prompt-box">
+<button class="copy-btn" data-copy="negativeSpacePrompt">📋 Copy Prompt</button>
+
+<textarea id="negativeSpacePrompt" readonly>
+Minimalist portrait with negative space, clean background, luxury magazine photography.
+</textarea>
+
+</div>
+
+<ul class="composition-list">
+<li>✔ Posters</li>
+<li>✔ Magazine Covers</li>
+<li>✔ Social Media Graphics</li>
+</ul>
+
+</div>
+
+</div>
+
+<!-- Depth Layers -->
+
+<div class="composition-card">
+
+<img src="DEPTH_LAYERS.webp" alt="Depth Layers">
+
+<div class="composition-content">
+
+<span class="composition-tag">Cinematic Depth</span>
+
+<h3>Foreground / Midground / Background</h3>
+
+<p>
+Add layers to create realistic cinematic depth.
+</p>
+
+<div class="prompt-box">
+<button class="copy-btn" data-copy="depthPrompt">📋 Copy Prompt</button>
+
+<textarea id="depthPrompt" readonly>
+Foreground flowers, subject in midground, mountains in background, cinematic depth, HDR photography.
+</textarea>
+
+</div>
+
+<ul class="composition-list">
+<li>✔ Landscape</li>
+<li>✔ Nature</li>
+<li>✔ AI Environment Design</li>
+</ul>
+
+</div>
+
+</div>
+
+<!-- Center Composition -->
+
+<div class="composition-card">
+
+<img src="CENTER_COMPOSITION.webp" alt="Center Composition">
+
+<div class="composition-content">
+
+<span class="composition-tag">Instagram Favorite</span>
+
+<h3>Center Composition</h3>
+
+<p>
+Place the subject exactly in the middle for powerful visual balance.
+</p>
+
+<div class="prompt-box">
+<button class="copy-btn" data-copy="centerPrompt">📋 Copy Prompt</button>
+
+<textarea id="centerPrompt" readonly>
+Centered portrait composition, symmetrical background, DSLR photography, ultra realistic.
+</textarea>
+
+</div>
+
+<ul class="composition-list">
+<li>✔ Portraits</li>
+<li>✔ Product Photos</li>
+<li>✔ Fashion</li>
+</ul>
+
+</div>
+
+</div>
+
+<!-- Golden Ratio -->
+
+<div class="composition-card">
+
+<img src="GOLDEN_RATIO.webp" alt="Golden Ratio Composition">
+
+<div class="composition-content">
+
+<span class="composition-tag">Advanced</span>
+
+<h3>Golden Ratio</h3>
+
+<p>
+Use spiral composition for naturally pleasing visuals.
+</p>
+
+<div class="prompt-box">
+<button class="copy-btn" data-copy="goldenRatioPrompt">📋 Copy Prompt</button>
+
+<textarea id="goldenRatioPrompt" readonly>
+Golden ratio spiral composition, luxury portrait, cinematic photography, ultra HD masterpiece.
+</textarea>
+
+</div>
+
+<ul class="composition-list">
+<li>✔ Fine Art</li>
+<li>✔ Luxury Posters</li>
+<li>✔ AI Wallpapers</li>
+</ul>
+
+</div>
+
+</div>
+
+<!-- Diagonal Composition -->
+
+<div class="composition-card">
+
+<img src="DIAGONAL.webp" alt="Diagonal Composition">
+
+<div class="composition-content">
+
+<span class="composition-tag">Dynamic</span>
+
+<h3>Diagonal Composition</h3>
+
+<p>
+Diagonal lines create movement and energy inside an image.
+</p>
+
+<div class="prompt-box">
+<button class="copy-btn" data-copy="diagonalPrompt">📋 Copy Prompt</button>
+
+<textarea id="diagonalPrompt" readonly>
+Diagonal composition, action portrait, cinematic movement, vibrant lighting.
+</textarea>
+
+</div>
+
+<ul class="composition-list">
+<li>✔ Sports</li>
+<li>✔ Dance</li>
+<li>✔ Action Posters</li>
+</ul>
+
+</div>
+
+</div>
+
+<!-- Fill the Frame -->
+
+<div class="composition-card">
+
+<img src="FILL_FRAME.webp" alt="Fill the Frame Composition">
+
+<div class="composition-content">
+
+<span class="composition-tag">Detail Focus</span>
+
+<h3>Fill the Frame</h3>
+
+<p>
+Make the subject occupy almost the entire frame for maximum impact.
+</p>
+
+<div class="prompt-box">
+<button class="copy-btn" data-copy="fillPrompt">📋 Copy Prompt</button>
+
+<textarea id="fillPrompt" readonly>
+Close portrait filling the frame, sharp eyes, ultra realistic DSLR portrait, HDR lighting.
+</textarea>
+
+</div>
+
+<ul class="composition-list">
+<li>✔ Beauty Portrait</li>
+<li>✔ Wildlife</li>
+<li>✔ Food Photography</li>
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+/* =========================================================
+ MODULE 03 — COMPOSITION MASTERCLASS
+========================================================= */
+
+.composition-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:26px;
+margin-top:35px;
+}
+
+.composition-card{
+background:#161616;
+border-radius:22px;
+border:1px solid rgba(255,255,255,.08);
+overflow:hidden;
+transition:.35s;
+}
+
+.composition-card:hover{
+transform:translateY(-8px);
+border-color:#8B5CF6;
+box-shadow:0 15px 35px rgba(139,92,246,.18);
+}
+
+.composition-card img{
+width:100%;
+aspect-ratio:4/5;
+object-fit:cover;
+display:block;
+}
+
+.composition-content{
+padding:22px;
+}
+
+.composition-tag{
+display:inline-block;
+padding:6px 14px;
+border-radius:30px;
+background:#8B5CF622;
+color:#C8B4FF;
+font-size:12px;
+font-weight:700;
+margin-bottom:12px;
+}
+
+.composition-content h3{
+font-size:22px;
+margin-bottom:10px;
+color:#fff;
+}
+
+.composition-content p{
+font-size:14px;
+color:#bdbdbd;
+line-height:1.7;
+margin-bottom:18px;
+}
+
+.composition-list{
+margin-top:18px;
+padding-left:18px;
+color:#D5C8FF;
+}
+
+.composition-list li{
+margin-bottom:8px;
+font-size:14px;
+}
+
+@media(max-width:768px){
+
+.composition-grid{
+grid-template-columns:1fr;
+}
+
+.composition-content{
+padding:18px;
+}
+
+}
+
+<section class="mgs-section" id="color-library">
+
+<div class="mgs-heading">
+<span class="heading-badge">COLOR STYLE LIBRARY</span>
+
+<h2 class="section-title">
+🌈 Choose Your Cinematic Color Style
+</h2>
+
+<p class="section-sub">
+Click a color style to see prompt keywords and best use cases.
+</p>
+
+</div>
+
+<div class="color-filter">
+
+<button class="color-chip active" data-color="all">All</button>
+
+<button class="color-chip" data-color="warm">Warm</button>
+
+<button class="color-chip" data-color="cool">Cool</button>
+
+<button class="color-chip" data-color="film">Film</button>
+
+<button class="color-chip" data-color="luxury">Luxury</button>
+
+<button class="color-chip" data-color="cyberpunk">Cyberpunk</button>
+
+</div>
+
+<div class="color-grid">
+
+<div class="color-card" data-color="warm">
+<h3>Golden Hour</h3>
+<p>Warm orange cinematic portrait.</p>
+</div>
+
+<div class="color-card" data-color="warm">
+<h3>Golden Brown</h3>
+<p>Luxury wedding color palette.</p>
+</div>
+
+<div class="color-card" data-color="cool">
+<h3>Teal & Orange</h3>
+<p>Hollywood cinematic look.</p>
+</div>
+
+<div class="color-card" data-color="cool">
+<h3>Cool Blue</h3>
+<p>Night cinematic portrait.</p>
+</div>
+
+<div class="color-card" data-color="film">
+<h3>Kodak Film</h3>
+<p>Vintage realistic film look.</p>
+</div>
+
+<div class="color-card" data-color="film">
+<h3>Fuji Film</h3>
+<p>Pastel green cinematic style.</p>
+</div>
+
+<div class="color-card" data-color="luxury">
+<h3>Black & Gold</h3>
+<p>Premium invitation and product look.</p>
+</div>
+
+<div class="color-card" data-color="cyberpunk">
+<h3>Neon Cyberpunk</h3>
+<p>Blue & Pink futuristic style.</p>
+</div>
+
+</div>
+
+</section>
+
+/* ==========================================
+ COLOR SCIENCE MASTERCLASS
+========================================== */
+
+.color-filter{
+display:flex;
+gap:12px;
+flex-wrap:wrap;
+margin:30px 0;
+}
+
+.color-chip{
+padding:10px 18px;
+border-radius:30px;
+background:#171717;
+border:1px solid rgba(255,255,255,.08);
+cursor:pointer;
+color:#ddd;
+font-weight:600;
+transition:.3s;
+}
+
+.color-chip.active,
+.color-chip:hover{
+background:#06B6D4;
+color:#000;
+}
+
+.color-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+gap:20px;
+}
+
+.color-card{
+padding:22px;
+border-radius:18px;
+background:#161616;
+border:1px solid rgba(255,255,255,.08);
+transition:.3s;
+}
+
+.color-card:hover{
+transform:translateY(-6px);
+border-color:#06B6D4;
+box-shadow:0 12px 28px rgba(6,182,212,.18);
+}
+
+<script>
+
+/* ==========================================
+COLOR FILTER SYSTEM
+========================================== */
+
+const colorButtons=document.querySelectorAll(".color-chip");
+const colorCards=document.querySelectorAll(".color-card");
+
+colorButtons.forEach(button=>{
+
+button.addEventListener("click",()=>{
+
+colorButtons.forEach(b=>b.classList.remove("active"));
+
+button.classList.add("active");
+
+const selected=button.dataset.color;
+
+colorCards.forEach(card=>{
+
+if(selected==="all" || card.dataset.color===selected){
+card.style.display="block";
+}else{
+card.style.display="none";
+}
+
+});
+
+});
+
+});
+
+</script>
+
+<!-- =========================================================
+ MGS AI ACADEMY — PHOTOGRAPHY STYLE ENCYCLOPEDIA
+ MODULE 03 — PART 4A
+========================================================= -->
+
+<section class="mgs-section" id="style-library">
+
+<div class="mgs-heading">
+<span class="heading-badge">PHOTOGRAPHY STYLE ENCYCLOPEDIA</span>
+
+<h2 class="section-title">
+📸 Professional Photography & AI Image Styles
+</h2>
+
+<p class="section-sub">
+Choose a photography style and use the ready-to-use AI prompt.
+</p>
+</div>
+
+<div class="style-grid">
+
+<!-- Hyper Realistic -->
+<div class="style-card">
+<img src="HYPER_REALISTIC.webp" alt="Hyper Realistic Style">
+<div class="style-content">
+<span class="style-tag">Realistic</span>
+<h3>Hyper Realistic Portrait</h3>
+<p>Ultra detailed DSLR portrait with realistic skin texture and HDR lighting.</p>
+<textarea readonly>Hyper realistic Indian portrait, 85mm lens, natural skin pores, cinematic lighting, ultra HD, HDR.</textarea>
+</div>
+</div>
+
+<!-- Cinematic -->
+<div class="style-card">
+<img src="CINEMATIC.webp" alt="Cinematic Style">
+<div class="style-content">
+<span class="style-tag">Cinema</span>
+<h3>Cinematic Portrait</h3>
+<p>Movie-style portrait with dramatic lighting and teal-orange grading.</p>
+<textarea readonly>Cinematic portrait, teal orange grading, rim light, volumetric light, shallow depth of field.</textarea>
+</div>
+</div>
+
+<!-- Editorial Fashion -->
+<div class="style-card">
+<img src="EDITORIAL.webp" alt="Editorial Fashion">
+<div class="style-content">
+<span class="style-tag">Fashion</span>
+<h3>Editorial Fashion</h3>
+<p>Magazine cover style portrait with premium studio lighting.</p>
+<textarea readonly>Editorial fashion portrait, Vogue magazine style, softbox lighting, luxury outfit.</textarea>
+</div>
+</div>
+
+<!-- Luxury Product -->
+<div class="style-card">
+<img src="LUXURY_PRODUCT.webp" alt="Luxury Product">
+<div class="style-content">
+<span class="style-tag">Luxury</span>
+<h3>Luxury Product Photography</h3>
+<p>Black and gold premium product photography.</p>
+<textarea readonly>Luxury product photography, black gold background, studio lighting, ultra realistic.</textarea>
+</div>
+</div>
+
+<!-- Food -->
+<div class="style-card">
+<img src="FOOD_STYLE.webp" alt="Food Style">
+<div class="style-content">
+<span class="style-tag">Food</span>
+<h3>Food Photography</h3>
+<p>Top-view food photography with natural lighting.</p>
+<textarea readonly>Top-down food photography, natural window light, realistic texture, HDR food styling.</textarea>
+</div>
+</div>
+
+<!-- Vintage Film -->
+<div class="style-card">
+<img src="VINTAGE_FILM.webp" alt="Vintage Film Style">
+<div class="style-content">
+<span class="style-tag">Film Look</span>
+<h3>Vintage Kodak Film</h3>
+<p>Classic Kodak Portra warm cinematic film look.</p>
+<textarea readonly>Kodak Portra film look, vintage warm colors, subtle grain, cinematic portrait.</textarea>
+</div>
+</div>
+
+</div>
+
+</section>
+
+/* ===== PHOTOGRAPHY STYLE LIBRARY ===== */
+
+.style-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:24px;
+margin-top:30px;
+}
+
+.style-card{
+background:#161616;
+border-radius:20px;
+overflow:hidden;
+border:1px solid rgba(255,255,255,.08);
+transition:.3s;
+}
+
+.style-card:hover{
+transform:translateY(-6px);
+border-color:#00EAFF;
+box-shadow:0 12px 30px rgba(0,234,255,.15);
+}
+
+.style-card img{
+width:100%;
+aspect-ratio:4/5;
+object-fit:cover;
+}
+
+.style-content{
+padding:20px;
+}
+
+.style-tag{
+display:inline-block;
+padding:6px 12px;
+background:#00EAFF22;
+color:#00EAFF;
+border-radius:20px;
+font-size:12px;
+font-weight:700;
+margin-bottom:10px;
+}
+
+.style-content textarea{
+width:100%;
+height:90px;
+background:#0f0f0f;
+color:#fff;
+border:none;
+border-radius:10px;
+padding:10px;
+resize:none;
+margin-top:12px;
+font-size:13px;
+}
+
+<!-- =========================================================
+ MGS AI ACADEMY — ADVANCED AI STYLES
+ MODULE 03 — PART 4B
+========================================================= -->
+
+<section class="mgs-section" id="advanced-ai-styles">
+
+  <div class="mgs-heading">
+    <span class="heading-badge">ADVANCED AI STYLES</span>
+
+    <h2 class="section-title">
+      🎨 12 Advanced AI Image Generation Styles
+    </h2>
+
+    <p class="section-sub">
+      Professional AI styles for ChatGPT, Leonardo AI, Midjourney and Grok AI.
+    </p>
+  </div>
+
+  <div class="style-grid">
+
+    <div class="style-card">
+      <img src="ANIME_REALISTIC.webp" alt="Anime Realistic">
+      <div class="style-content">
+        <span class="style-tag">Anime</span>
+        <h3>Anime Realistic</h3>
+        <textarea readonly>Anime realistic portrait, detailed eyes, cinematic lighting, ultra HD.</textarea>
+      </div>
+    </div>
+
+    <div class="style-card">
+      <img src="GHIBLI.webp" alt="Ghibli Style">
+      <div class="style-content">
+        <span class="style-tag">Ghibli</span>
+        <h3>Studio Ghibli Style</h3>
+        <textarea readonly>Studio Ghibli illustration, soft colors, magical nature, dreamy atmosphere.</textarea>
+      </div>
+    </div>
+
+    <div class="style-card">
+      <img src="PIXAR.webp" alt="Pixar Style">
+      <div class="style-content">
+        <span class="style-tag">3D Cartoon</span>
+        <h3>Pixar / Disney Style</h3>
+        <textarea readonly>Pixar 3D character, colorful cinematic lighting, expressive face.</textarea>
+      </div>
+    </div>
+
+    <div class="style-card">
+      <img src="OCTANE.webp" alt="Octane Render">
+      <div class="style-content">
+        <span class="style-tag">3D Render</span>
+        <h3>Octane Render</h3>
+        <textarea readonly>Ultra realistic octane render, global illumination, ray tracing, 8K.</textarea>
+      </div>
+    </div>
+
+    <div class="style-card">
+      <img src="FANTASY.webp" alt="Fantasy Art">
+      <div class="style-content">
+        <span class="style-tag">Fantasy</span>
+        <h3>Fantasy Art</h3>
+        <textarea readonly>Fantasy warrior, magical forest, cinematic volumetric lighting.</textarea>
+      </div>
+    </div>
+
+    <div class="style-card">
+      <img src="SCIFI.webp" alt="Sci-Fi Style">
+      <div class="style-content">
+        <span class="style-tag">Sci-Fi</span>
+        <h3>Sci-Fi Futuristic</h3>
+        <textarea readonly>Futuristic sci-fi city, neon lights, cinematic cyber world.</textarea>
+      </div>
+    </div>
+
+    <div class="style-card">
+      <img src="CYBERPUNK.webp" alt="Cyberpunk Style">
+      <div class="style-content">
+        <span class="style-tag">Cyberpunk</span>
+        <h3>Cyberpunk Portrait</h3>
+        <textarea readonly>Cyberpunk portrait, blue pink neon, rainy night, futuristic city.</textarea>
+      </div>
+    </div>
+
+    <div class="style-card">
+      <img src="WATERCOLOR.webp" alt="Watercolor Style">
+      <div class="style-content">
+        <span class="style-tag">Painting</span>
+        <h3>Watercolor Painting</h3>
+        <textarea readonly>Soft watercolor painting, artistic brush strokes, pastel colors.</textarea>
+      </div>
+    </div>
+
+    <div class="style-card">
+      <img src="OILPAINT.webp" alt="Oil Painting Style">
+      <div class="style-content">
+        <span class="style-tag">Classic Art</span>
+        <h3>Oil Painting</h3>
+        <textarea readonly>Classical oil painting portrait, Renaissance lighting, rich texture.</textarea>
+      </div>
+    </div>
+
+    <div class="style-card">
+      <img src="SKETCH.webp" alt="Pencil Sketch">
+      <div class="style-content">
+        <span class="style-tag">Sketch</span>
+        <h3>Pencil Sketch</h3>
+        <textarea readonly>Realistic pencil sketch portrait, graphite drawing, detailed shading.</textarea>
+      </div>
+    </div>
+
+    <div class="style-card">
+      <img src="LOWPOLY.webp" alt="Low Poly Style">
+      <div class="style-content">
+        <span class="style-tag">3D Art</span>
+        <h3>Low Poly 3D</h3>
+        <textarea readonly>Low poly 3D portrait, geometric shapes, colorful lighting.</textarea>
+      </div>
+    </div>
+
+    <div class="style-card">
+      <img src="ISOMETRIC.webp" alt="Isometric Style">
+      <div class="style-content">
+        <span class="style-tag">Illustration</span>
+        <h3>Isometric Illustration</h3>
+        <textarea readonly>Isometric 3D illustration, modern design, minimal pastel palette.</textarea>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+/* ===== ADVANCED AI STYLES ===== */
+
+#advanced-ai-styles .style-card{
+  border-top:3px solid #8B5CF6;
+}
+
+#advanced-ai-styles .style-tag{
+  background:#8B5CF622;
+  color:#C4B5FD;
+}
+
+#advanced-ai-styles textarea{
+  width:100%;
+  height:80px;
+  background:#101010;
+  color:#fff;
+  border:none;
+  border-radius:10px;
+  padding:10px;
+  resize:none;
+  margin-top:12px;
+}
+
+<!-- =========================================================
+ MGS AI ACADEMY — CHATGPT IMAGE GENERATOR MASTERCLASS
+ MODULE 04 — PART 1
+========================================================= -->
+
+<section class="mgs-section" id="chatgpt-masterclass">
+
+  <div class="mgs-heading">
+    <span class="heading-badge">CHATGPT IMAGE GENERATOR</span>
+
+    <h2 class="section-title">
+      🤖 ChatGPT Image Generator Masterclass
+    </h2>
+
+    <p class="section-sub">
+      Learn how to create professional AI images inside ChatGPT using powerful prompts.
+    </p>
+  </div>
+
+  <div class="academy-grid">
+
+    <!-- Portrait -->
+    <div class="academy-card">
+      <img src="CHATGPT_PORTRAIT.webp" alt="AI Portrait">
+
+      <h3>Professional Portrait Prompt</h3>
+
+      <p>Ultra realistic DSLR portrait with cinematic lighting.</p>
+
+      <div class="prompt-box">
+        <button class="copy-btn" data-copy="chatgptPortrait">📋 Copy Prompt</button>
+
+        <textarea id="chatgptPortrait" readonly>
+Ultra realistic Indian portrait, eye level camera, 85mm lens, golden hour lighting, shallow depth of field, HDR, cinematic photography, ultra HD.
+        </textarea>
+      </div>
+    </div>
+
+    <!-- Wedding -->
+    <div class="academy-card">
+      <img src="CHATGPT_WEDDING.webp" alt="Wedding Prompt">
+
+      <h3>Wedding Cinematic Prompt</h3>
+
+      <p>Luxury Indian wedding portrait with warm cinematic color grading.</p>
+
+      <div class="prompt-box">
+        <button class="copy-btn" data-copy="chatgptWedding">📋 Copy Prompt</button>
+
+        <textarea id="chatgptWedding" readonly>
+Indian bride and groom, luxury wedding portrait, golden hour sunlight, cinematic lighting, realistic skin texture, ultra HD.
+        </textarea>
+      </div>
+    </div>
+
+    <!-- Thumbnail -->
+    <div class="academy-card">
+      <img src="CHATGPT_THUMBNAIL.webp" alt="Thumbnail Prompt">
+
+      <h3>YouTube Thumbnail Prompt</h3>
+
+      <p>Bright, clickable thumbnail with expressive face.</p>
+
+      <div class="prompt-box">
+        <button class="copy-btn" data-copy="chatgptThumb">📋 Copy Prompt</button>
+
+        <textarea id="chatgptThumb" readonly>
+Close-up expressive face, vibrant colorful background, cinematic lighting, ultra sharp thumbnail, 16:9 composition.
+        </textarea>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+/* ===== CHATGPT MASTERCLASS ===== */
+
+#chatgpt-masterclass .academy-card{
+border-top:3px solid #00EAFF;
+}
+
+#chatgpt-masterclass .academy-card h3{
+color:#00EAFF;
+}
+
+<!-- =========================================================
+ MGS AI ACADEMY — LEONARDO AI MASTERCLASS
+ MODULE 04 — PART 2
+========================================================= -->
+
+<section class="mgs-section" id="leonardo-masterclass">
+
+<div class="mgs-heading">
+<span class="heading-badge">LEONARDO AI MASTERCLASS</span>
+
+<h2 class="section-title">
+🎨 Leonardo AI — Models, Settings & Prompt Guide
+</h2>
+
+<p class="section-sub">
+Learn the best Leonardo AI models and settings for professional image generation.
+</p>
+</div>
+
+<div class="academy-grid">
+
+<!-- Phoenix -->
+<div class="academy-card">
+<img src="LEONARDO_PHOENIX.webp" alt="Leonardo Phoenix">
+<h3>Phoenix Model</h3>
+<p>Best for ultra realistic portraits and cinematic photography.</p>
+<div class="prompt-box">
+<button class="copy-btn" data-copy="phoenixPrompt">📋 Copy Prompt</button>
+<textarea id="phoenixPrompt" readonly>
+Ultra realistic Indian portrait, Phoenix model, cinematic lighting, HDR, 85mm lens, realistic skin texture.
+</textarea>
+</div>
+</div>
+
+<!-- Vision XL -->
+<div class="academy-card">
+<img src="LEONARDO_VISIONXL.webp" alt="Vision XL">
+<h3>Vision XL Model</h3>
+<p>Best for product photography, fashion and realistic images.</p>
+<div class="prompt-box">
+<button class="copy-btn" data-copy="visionPrompt">📋 Copy Prompt</button>
+<textarea id="visionPrompt" readonly>
+Luxury perfume bottle, Vision XL model, softbox lighting, premium black background, ultra HD.
+</textarea>
+</div>
+</div>
+
+<!-- Anime XL -->
+<div class="academy-card">
+<img src="LEONARDO_ANIME.webp" alt="Anime XL">
+<h3>Anime XL Model</h3>
+<p>Best for anime and stylized illustrations.</p>
+<div class="prompt-box">
+<button class="copy-btn" data-copy="animePrompt">📋 Copy Prompt</button>
+<textarea id="animePrompt" readonly>
+Anime realistic girl portrait, Anime XL model, colorful cinematic lighting, ultra detailed eyes.
+</textarea>
+</div>
+</div>
+
+</div>
+
+</section>
+
+/* ===== LEONARDO MASTERCLASS ===== */
+
+#leonardo-masterclass .academy-card{
+  border-top:3px solid #8B5CF6;
+}
+
+#leonardo-masterclass .academy-card h3{
+  color:#C4B5FD;
+}
+
+<!-- =========================================================
+ MGS AI ACADEMY — MIDJOURNEY MASTERCLASS
+ MODULE 04 — PART 3
+========================================================= -->
+
+<section class="mgs-section" id="midjourney-masterclass">
+
+<div class="mgs-heading">
+<span class="heading-badge">MIDJOURNEY MASTERCLASS</span>
+
+<h2 class="section-title">
+🟣 Midjourney — Parameters, Styles & Prompt Guide
+</h2>
+
+<p class="section-sub">
+Master Midjourney parameters to generate professional AI artwork.
+</p>
+</div>
+
+<div class="academy-grid">
+
+<div class="academy-card">
+<img src="MIDJOURNEY_CINEMATIC.webp" alt="Midjourney Cinematic">
+
+<h3>Cinematic Portrait Prompt</h3>
+
+<div class="prompt-box">
+<button class="copy-btn" data-copy="mjPortrait">📋 Copy Prompt</button>
+
+<textarea id="mjPortrait" readonly>
+Indian cinematic portrait, golden hour, 85mm lens, ultra realistic, HDR --ar 4:5 --stylize 250 --quality 2
+</textarea>
+</div>
+</div>
+
+<div class="academy-card">
+<img src="MIDJOURNEY_FANTASY.webp" alt="Fantasy Style">
+
+<h3>Fantasy Art Prompt</h3>
+
+<div class="prompt-box">
+<button class="copy-btn" data-copy="mjFantasy">📋 Copy Prompt</button>
+
+<textarea id="mjFantasy" readonly>
+Fantasy warrior queen, magical forest, cinematic volumetric lighting --stylize 700 --quality 2 --ar 16:9
+</textarea>
+</div>
+</div>
+
+<div class="academy-card">
+<img src="MIDJOURNEY_PRODUCT.webp" alt="Luxury Product">
+
+<h3>Luxury Product Prompt</h3>
+
+<div class="prompt-box">
+<button class="copy-btn" data-copy="mjProduct">📋 Copy Prompt</button>
+
+<textarea id="mjProduct" readonly>
+Luxury perfume bottle, black gold background, studio softbox lighting --stylize 150 --quality 2 --ar 1:1
+</textarea>
+</div>
+</div>
+
+</div>
+
+</section>
+
+/* ===== MIDJOURNEY MASTERCLASS ===== */
+
+#midjourney-masterclass .academy-card{
+  border-top:3px solid #A855F7;
+}
+
+#midjourney-masterclass .academy-card h3{
+  color:#D8B4FE;
+}
+
+<!-- =========================================================
+ MGS AI ACADEMY — VIDEO AI MASTERCLASS
+ MODULE 04 — PART 4
+========================================================= -->
+
+<section class="mgs-section" id="video-ai-masterclass">
+
+  <div class="mgs-heading">
+    <span class="heading-badge">VIDEO AI MASTERCLASS</span>
+
+    <h2 class="section-title">
+      🎥 Grok AI + Video Generator AI Guide
+    </h2>
+
+    <p class="section-sub">
+      Learn cinematic AI video prompts for Grok AI, Veo, Kling, Runway, Pika and Sora.
+    </p>
+  </div>
+
+  <div class="academy-grid">
+
+    <div class="academy-card">
+      <img src="GROK_VIDEO.webp" alt="Grok AI Video">
+      <h3>Grok AI Cinematic Video</h3>
+
+      <textarea readonly id="grokVideoPrompt">
+Cinematic Indian wedding video, golden hour, slow dolly shot, soft rim light, realistic motion, 4K, 24fps.
+      </textarea>
+
+      <button class="copy-btn" data-copy="grokVideoPrompt">📋 Copy Prompt</button>
+    </div>
+
+    <div class="academy-card">
+      <img src="RUNWAY_VIDEO.webp" alt="Runway AI">
+      <h3>Runway AI Camera Motion</h3>
+
+      <textarea readonly id="runwayPrompt">
+Tracking shot following a bride, smooth gimbal movement, shallow depth of field, cinematic color grading.
+      </textarea>
+
+      <button class="copy-btn" data-copy="runwayPrompt">📋 Copy Prompt</button>
+    </div>
+
+    <div class="academy-card">
+      <img src="KLING_VIDEO.webp" alt="Kling AI">
+      <h3>Kling AI Action Prompt</h3>
+
+      <textarea readonly id="klingPrompt">
+Hero walking through futuristic city, handheld camera, neon lights, rain, cinematic slow motion, 4K.
+      </textarea>
+
+      <button class="copy-btn" data-copy="klingPrompt">📋 Copy Prompt</button>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- =========================================================
+ MGS AI ACADEMY — PROMPT BUILDER TOOLKIT
+ MODULE 05 — PART 1
+========================================================= -->
+
+<section class="mgs-section" id="prompt-builder">
+
+<div class="mgs-heading">
+<span class="heading-badge">PROMPT BUILDER TOOLKIT</span>
+
+<h2 class="section-title">
+🛠️ Build Your AI Prompt in Seconds
+</h2>
+
+<p class="section-sub">
+Select camera, lighting and style to generate a professional prompt.
+</p>
+</div>
+
+<div class="builder-card">
+
+<label>Subject</label>
+<input id="subjectInput" placeholder="Example: Indian bride portrait">
+
+<label>Camera Angle</label>
+<select id="angleInput">
+<option>Eye Level</option>
+<option>Low Angle</option>
+<option>High Angle</option>
+<option>Top Angle</option>
+<option>Dutch Angle</option>
+</select>
+
+<label>Lighting</label>
+<select id="lightInput">
+<option>Golden Hour</option>
+<option>Rembrandt</option>
+<option>Butterfly</option>
+<option>Softbox</option>
+<option>Rim Light</option>
+</select>
+
+<label>Style</label>
+<select id="styleInput">
+<option>Cinematic</option>
+<option>Hyper Realistic</option>
+<option>Luxury Wedding</option>
+<option>Editorial Fashion</option>
+<option>Cyberpunk</option>
+</select>
+
+<button onclick="buildPrompt()">✨ Generate Prompt</button>
+
+<textarea id="outputPrompt" readonly placeholder="Your AI prompt will appear here..."></textarea>
+
+</div>
+
+</section>
+
+/* ===== PROMPT BUILDER ===== */
+
+.builder-card{
+background:#161616;
+padding:24px;
+border-radius:20px;
+border:1px solid rgba(255,255,255,.08);
+display:flex;
+flex-direction:column;
+gap:14px;
+}
+
+.builder-card input,
+.builder-card select,
+.builder-card textarea{
+background:#0f0f0f;
+color:#fff;
+border:none;
+padding:14px;
+border-radius:12px;
+}
+
+.builder-card button{
+background:#00EAFF;
+color:#000;
+padding:14px;
+border:none;
+border-radius:12px;
+font-weight:700;
+cursor:pointer;
+}
+
+<script>
+function buildPrompt(){
+
+const subject=document.getElementById("subjectInput").value;
+const angle=document.getElementById("angleInput").value;
+const light=document.getElementById("lightInput").value;
+const style=document.getElementById("styleInput").value;
+
+const prompt=`${subject}, ${angle} camera angle, ${light} lighting, ${style} style, ultra realistic, HDR, 8K, DSLR photography`;
+
+document.getElementById("outputPrompt").value=prompt;
+
+}
+</script>
+
+<!-- =========================================================
+ MGS AI ACADEMY — NEGATIVE PROMPT ENCYCLOPEDIA
+ MODULE 05 — PART 2
+========================================================= -->
+
+<section class="mgs-section" id="negative-library">
+
+<div class="mgs-heading">
+  <span class="heading-badge">NEGATIVE PROMPT ENCYCLOPEDIA</span>
+
+  <h2 class="section-title">
+    🚫 Professional Negative Prompt Library
+  </h2>
+
+  <p class="section-sub">
+    Remove common AI mistakes using ready-to-use negative prompts.
+  </p>
+</div>
+
+<div class="negative-grid">
+
+  <div class="negative-card">
+    <h3>👤 Portrait Negative Prompt</h3>
+    <textarea id="negPortrait" readonly>blurry, low quality, bad anatomy, extra fingers, deformed face, plastic skin, watermark, text, logo</textarea>
+    <button class="copy-btn" data-copy="negPortrait">📋 Copy</button>
+  </div>
+
+  <div class="negative-card">
+    <h3>💍 Wedding Negative Prompt</h3>
+    <textarea id="negWedding" readonly>duplicate bride, extra hands, blurry jewelry, bad eyes, cropped face, watermark</textarea>
+    <button class="copy-btn" data-copy="negWedding">📋 Copy</button>
+  </div>
+
+  <div class="negative-card">
+    <h3>📦 Product Negative Prompt</h3>
+    <textarea id="negProduct" readonly>blurry object, distorted shape, text, logo, watermark, low detail, noisy background</textarea>
+    <button class="copy-btn" data-copy="negProduct">📋 Copy</button>
+  </div>
+
+  <div class="negative-card">
+    <h3>🎬 Video AI Negative Prompt</h3>
+    <textarea id="negVideo" readonly>camera shake, flickering, extra limbs, blurry motion, duplicated objects, low resolution</textarea>
+    <button class="copy-btn" data-copy="negVideo">📋 Copy</button>
+  </div>
+
+</div>
+
+</section>
+
+/* ===== NEGATIVE PROMPT LIBRARY ===== */
+
+.negative-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:20px;
+}
+
+.negative-card{
+background:#161616;
+padding:20px;
+border-radius:18px;
+border-left:4px solid #EF4444;
+}
+
+.negative-card h3{
+color:#F87171;
+margin-bottom:12px;
+}
+
+.negative-card textarea{
+width:100%;
+height:110px;
+background:#0F0F0F;
+color:#fff;
+border:none;
+padding:10px;
+border-radius:10px;
+resize:none;
+margin-bottom:12px;
+}
+
+<!-- =========================================================
+ MGS AI ACADEMY — AI PROMPT ENCYCLOPEDIA
+ MODULE 05 — PART 3A
+========================================================= -->
+
+<section class="mgs-section" id="prompt-encyclopedia">
+
+<div class="mgs-heading">
+<span class="heading-badge">AI PROMPT ENCYCLOPEDIA</span>
+
+<h2 class="section-title">
+📚 Ready-to-Use Professional AI Prompts
+</h2>
+
+<p class="section-sub">
+Copy professional prompts for ChatGPT, Leonardo AI, Midjourney and Grok AI.
+</p>
+
+</div>
+
+<!-- Prompt Card Example -->
+
+<div class="prompt-library-card">
+
+<h3>👤 Hyper Realistic Portrait</h3>
+
+<p>Professional DSLR portrait prompt.</p>
+
+<textarea id="promptPortrait" readonly>
+Indian man portrait, eye level camera, 85mm lens, golden hour lighting, shallow depth of field, ultra realistic skin texture, HDR, cinematic photography, 8K.
+</textarea>
+
+<button class="copy-btn" data-copy="promptPortrait">📋 Copy Prompt</button>
+
+</div>
+
+<div class="prompt-library-card">
+
+<h3>💍 Luxury Wedding Portrait</h3>
+
+<textarea id="promptWedding" readonly>
+Indian bride and groom, luxury wedding outfit, golden hour sunlight, warm cinematic color grading, realistic skin, HDR, 8K.
+</textarea>
+
+<button class="copy-btn" data-copy="promptWedding">📋 Copy Prompt</button>
+
+</div>
+
+<div class="prompt-library-card">
+
+<h3>🎬 Cinematic Movie Poster</h3>
+
+<textarea id="promptMovie" readonly>
+Hero portrait, teal orange cinematic color grading, rim lighting, volumetric fog, dramatic expression, ultra realistic poster, 8K.
+</textarea>
+
+<button class="copy-btn" data-copy="promptMovie">📋 Copy Prompt</button>
+
+</div>
+
+<div class="prompt-library-card">
+
+<h3>📺 YouTube Thumbnail</h3>
+
+<textarea id="promptThumb" readonly>
+Close-up expressive face, vibrant colorful background, HDR lighting, ultra sharp thumbnail, 16:9 composition, click-worthy design.
+</textarea>
+
+<button class="copy-btn" data-copy="promptThumb">📋 Copy Prompt</button>
+
+</div>
+
+<div class="prompt-library-card">
+
+<h3>📦 Luxury Product Photography</h3>
+
+<textarea id="promptProduct" readonly>
+Luxury perfume bottle, black gold premium background, softbox studio lighting, realistic reflections, ultra HD product photography.
+</textarea>
+
+<button class="copy-btn" data-copy="promptProduct">📋 Copy Prompt</button>
+
+</div>
+
+<div class="prompt-library-card">
+
+<h3>🍔 Food Photography</h3>
+
+<textarea id="promptFood" readonly>
+Top-down delicious biryani, natural window light, realistic food texture, HDR, DSLR photography, restaurant menu style.
+</textarea>
+
+<button class="copy-btn" data-copy="promptFood">📋 Copy Prompt</button>
+
+</div>
+
+<div class="prompt-library-card">
+
+<h3>🌄 Cinematic Background</h3>
+
+<textarea id="promptBackground" readonly>
+Epic mountain landscape, sunrise, volumetric light rays, cinematic HDR, ultra detailed environment, 8K wallpaper.
+</textarea>
+
+<button class="copy-btn" data-copy="promptBackground">📋 Copy Prompt</button>
+
+</div>
+
+<div class="prompt-library-card">
+
+<h3>🎨 Motion Graphics Background</h3>
+
+<textarea id="promptMotion" readonly>
+Abstract blue cyan glowing particles, futuristic motion graphics background, neon light streaks, 4K wallpaper.
+</textarea>
+
+<button class="copy-btn" data-copy="promptMotion">📋 Copy Prompt</button>
+
+</div>
+
+<div class="prompt-library-card">
+
+<h3>🎉 Invitation Background</h3>
+
+<textarea id="promptInvitation" readonly>
+Luxury floral wedding invitation background, pastel flowers, golden ornaments, elegant white texture, ultra HD.
+</textarea>
+
+<button class="copy-btn" data-copy="promptInvitation">📋 Copy Prompt</button>
+
+</div>
+
+<div class="prompt-library-card">
+
+<h3>✨ Logo Text Effect</h3>
+
+<textarea id="promptLogo" readonly>
+3D metallic gold text effect, glossy reflections, luxury logo typography, black premium background, ultra realistic.
+</textarea>
+
+<button class="copy-btn" data-copy="promptLogo">📋 Copy Prompt</button>
+
+</div>
+
+</section>
+
+/* ===== PROMPT ENCYCLOPEDIA ===== */
+
+.prompt-library-card{
+background:#161616;
+border:1px solid rgba(255,255,255,.08);
+border-radius:18px;
+padding:20px;
+margin-bottom:20px;
+}
+
+.prompt-library-card h3{
+color:#00EAFF;
+margin-bottom:10px;
+}
+
+.prompt-library-card textarea{
+width:100%;
+height:110px;
+background:#0F0F0F;
+color:#FFFFFF;
+border:none;
+border-radius:10px;
+padding:12px;
+resize:none;
+margin:12px 0;
+}
+
+<!-- =========================================================
+ MGS AI GLOSSARY SEARCH
+========================================================= -->
+
+<section class="mgs-section" id="ai-glossary">
+
+<div class="mgs-heading">
+<span class="heading-badge">AI GLOSSARY</span>
+
+<h2 class="section-title">
+📖 AI & Photography Glossary
+</h2>
+
+<p class="section-sub">
+Search AI, Camera and Prompt Engineering terminology.
+</p>
+
+</div>
+
+<div class="glossary-search-box">
+
+<input
+type="text"
+id="glossarySearch"
+placeholder="Search term... Example: HDR, CFG, Dolly, Aperture">
+
+</div>
+
+<div class="glossary-list" id="glossaryList">
+
+<!-- Example -->
+
+<div class="glossary-card">
+
+<h3>HDR</h3>
+
+<p>High Dynamic Range — captures more highlight and shadow details.</p>
+
+</div>
+
+<div class="glossary-card">
+
+<h3>CFG Scale</h3>
+
+<p>Controls how closely AI follows your prompt.</p>
+
+</div>
+
+<div class="glossary-card">
+
+<h3>Depth of Field</h3>
+
+<p>Amount of scene that appears sharp from foreground to background.</p>
+
+</div>
+
+<div class="glossary-card">
+
+<h3>Dolly Shot</h3>
+
+<p>Camera physically moves toward or away from the subject.</p>
+
+</div>
+
+<div class="glossary-card">
+
+<h3>Rembrandt Lighting</h3>
+
+<p>Triangle-shaped light appears on one cheek creating dramatic portrait lighting.</p>
+
+</div>
+
+</div>
+
+</section>
+
+/* =====================================================
+ AI GLOSSARY
+===================================================== */
+
+.glossary-search-box{
+margin:25px 0;
+}
+
+.glossary-search-box input{
+width:100%;
+padding:16px 20px;
+background:#121212;
+border:1px solid rgba(255,255,255,.08);
+border-radius:14px;
+color:#fff;
+font-size:15px;
+}
+
+.glossary-list{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:20px;
+}
+
+.glossary-card{
+background:#161616;
+padding:20px;
+border-radius:16px;
+border-left:3px solid #22C55E;
+transition:.3s;
+}
+
+.glossary-card:hover{
+transform:translateY(-4px);
+box-shadow:0 12px 24px rgba(34,197,94,.12);
+}
+
+<script>
+
+/* =====================================
+GLOSSARY SEARCH
+===================================== */
+
+const glossaryInput=document.getElementById("glossarySearch");
+
+glossaryInput.addEventListener("keyup",()=>{
+
+const value=glossaryInput.value.toLowerCase();
+
+document.querySelectorAll(".glossary-card").forEach(card=>{
+
+card.style.display=card.innerText.toLowerCase().includes(value)
+? "block":"none";
+
+});
+
+});
+
+</script>
+
+<!-- =========================================================
+ MGS AI ACADEMY — CAMERA ANGLE ENCYCLOPEDIA
+ MODULE 06 PART 1
+========================================================= -->
+
+<section class="mgs-section" id="camera-angle-library">
+
+<div class="mgs-heading">
+
+<span class="heading-badge">CAMERA ANGLE ENCYCLOPEDIA</span>
+
+<h2 class="section-title">
+🎥 Camera Angle Masterclass (Photography + Video)
+</h2>
+
+<p class="section-sub">
+Learn the most important camera angles used in photography, filmmaking and AI prompts.
+</p>
+
+</div>
+
+<div class="angle-grid">
+
+<!-- 1 Eye Level -->
+
+<div class="angle-card">
+
+<img src="ANGLE_EYE_LEVEL.webp" alt="Eye Level Camera Angle">
+
+<div class="angle-content">
+
+<span class="angle-tag">Natural View</span>
+
+<h3>👁 Eye Level</h3>
+
+<p>Camera stays at subject eye height. Most natural looking angle.</p>
+
+<ul class="angle-list">
+<li>Portrait</li>
+<li>Interview</li>
+<li>Wedding</li>
+<li>AI Headshot</li>
+</ul>
+
+<textarea id="eyePrompt" readonly>
+Eye level camera angle, 85mm lens, golden hour lighting, realistic portrait photography, HDR.
+</textarea>
+
+<button class="copy-btn" data-copy="eyePrompt">
+📋 Copy AI Prompt
+</button>
+
+</div>
+
+</div>
+
+<!-- 2 Low Angle -->
+
+<div class="angle-card">
+
+<img src="ANGLE_LOW.webp" alt="Low Angle Camera">
+
+<div class="angle-content">
+
+<span class="angle-tag">Hero Look</span>
+
+<h3>⬆ Low Angle</h3>
+
+<p>Camera looks upward making subject powerful.</p>
+
+<ul class="angle-list">
+<li>Hero Poster</li>
+<li>Sports</li>
+<li>Temple</li>
+<li>Movie Scene</li>
+</ul>
+
+<textarea id="lowPrompt" readonly>
+Low angle cinematic portrait, heroic pose, dramatic sky, volumetric lighting, ultra realistic.
+</textarea>
+
+<button class="copy-btn" data-copy="lowPrompt">
+📋 Copy AI Prompt
+</button>
+
+</div>
+
+</div>
+
+<!-- 3 High Angle -->
+
+<div class="angle-card">
+
+<img src="ANGLE_HIGH.webp" alt="High Angle">
+
+<div class="angle-content">
+
+<span class="angle-tag">Soft Perspective</span>
+
+<h3>⬇ High Angle</h3>
+
+<p>Camera looks downward making subject appear smaller.</p>
+
+<ul class="angle-list">
+<li>Kids Portrait</li>
+<li>Food</li>
+<li>Storytelling</li>
+</ul>
+
+<textarea id="highPrompt" readonly>
+High angle portrait, soft daylight, cinematic storytelling photography.
+</textarea>
+
+<button class="copy-btn" data-copy="highPrompt">
+📋 Copy AI Prompt
+</button>
+
+</div>
+
+</div>
+
+<!-- 4 Top Angle -->
+
+<div class="angle-card">
+
+<img src="ANGLE_TOP.webp" alt="Top Angle">
+
+<div class="angle-content">
+
+<span class="angle-tag">Bird's Eye</span>
+
+<h3>🦅 Top Angle</h3>
+
+<p>Camera looks directly from above.</p>
+
+<ul class="angle-list">
+<li>Food Photography</li>
+<li>Flat Lay</li>
+<li>Product</li>
+</ul>
+
+<textarea id="topPrompt" readonly>
+Top-down food photography, natural window light, HDR food styling, realistic textures.
+</textarea>
+
+<button class="copy-btn" data-copy="topPrompt">
+📋 Copy AI Prompt
+</button>
+
+</div>
+
+</div>
+
+<!-- 5 Dutch Angle -->
+
+<div class="angle-card">
+
+<img src="ANGLE_DUTCH.webp" alt="Dutch Angle">
+
+<div class="angle-content">
+
+<span class="angle-tag">Drama</span>
+
+<h3>🎭 Dutch Angle</h3>
+
+<p>Tilted camera creates tension and action.</p>
+
+<ul class="angle-list">
+<li>Thriller</li>
+<li>Action Poster</li>
+<li>Cyberpunk</li>
+</ul>
+
+<textarea id="dutchPrompt" readonly>
+Dutch angle cyberpunk portrait, neon lighting, cinematic action poster.
+</textarea>
+
+<button class="copy-btn" data-copy="dutchPrompt">
+📋 Copy AI Prompt
+</button>
+
+</div>
+
+</div>
+
+<!-- 6 Over Shoulder -->
+
+<div class="angle-card">
+
+<img src="ANGLE_OVER_SHOULDER.webp" alt="Over Shoulder">
+
+<div class="angle-content">
+
+<span class="angle-tag">Conversation</span>
+
+<h3>👥 Over the Shoulder</h3>
+
+<p>Camera placed behind one subject focusing another.</p>
+
+<ul class="angle-list">
+<li>Dialogue</li>
+<li>Wedding</li>
+<li>Movie Scene</li>
+</ul>
+
+<textarea id="shoulderPrompt" readonly>
+Over the shoulder cinematic conversation, shallow depth of field, realistic lighting.
+</textarea>
+
+<button class="copy-btn" data-copy="shoulderPrompt">
+📋 Copy AI Prompt
+</button>
+
+</div>
+
+</div>
+
+<!-- 7 Worm's Eye -->
+
+<div class="angle-card">
+
+<img src="ANGLE_WORM.webp" alt="Worm Eye View">
+
+<div class="angle-content">
+
+<span class="angle-tag">Epic View</span>
+
+<h3>🐜 Worm's Eye View</h3>
+
+<p>Extreme low angle from ground level.</p>
+
+<ul class="angle-list">
+<li>Buildings</li>
+<li>Hero</li>
+<li>Nature Trees</li>
+</ul>
+
+<textarea id="wormPrompt" readonly>
+Worm's eye cinematic building shot, dramatic perspective, HDR architecture.
+</textarea>
+
+<button class="copy-btn" data-copy="wormPrompt">
+📋 Copy AI Prompt
+</button>
+
+</div>
+
+</div>
+
+<!-- 8 POV -->
+
+<div class="angle-card">
+
+<img src="ANGLE_POV.webp" alt="POV Camera">
+
+<div class="angle-content">
+
+<span class="angle-tag">First Person</span>
+
+<h3>🎮 POV Shot</h3>
+
+<p>Viewer sees exactly what character sees.</p>
+
+<ul class="angle-list">
+<li>Travel Reel</li>
+<li>Gaming</li>
+<li>Adventure</li>
+</ul>
+
+<textarea id="povPrompt" readonly>
+First person POV walking through forest, cinematic camera movement, realistic lighting.
+</textarea>
+
+<button class="copy-btn" data-copy="povPrompt">
+📋 Copy AI Prompt
+</button>
+
+</div>
+
+</div>
+
+<!-- 9 Macro -->
+
+<div class="angle-card">
+
+<img src="ANGLE_MACRO.webp" alt="Macro Camera">
+
+<div class="angle-content">
+
+<span class="angle-tag">Close Details</span>
+
+<h3>🔍 Macro Shot</h3>
+
+<p>Extreme close-up focusing tiny details.</p>
+
+<ul class="angle-list">
+<li>Flower</li>
+<li>Jewelry</li>
+<li>Eyes</li>
+</ul>
+
+<textarea id="macroPrompt" readonly>
+Macro photography, detailed flower petals, realistic water droplets, ultra HD.
+</textarea>
+
+<button class="copy-btn" data-copy="macroPrompt">
+📋 Copy AI Prompt
+</button>
+
+</div>
+
+</div>
+
+<!-- 10 Selfie -->
+
+<div class="angle-card">
+
+<img src="ANGLE_SELFIE.webp" alt="Selfie Angle">
+
+<div class="angle-content">
+
+<span class="angle-tag">Social Media</span>
+
+<h3>🤳 Selfie Angle</h3>
+
+<p>Handheld front-facing portrait.</p>
+
+<ul class="angle-list">
+<li>Instagram</li>
+<li>Vlog</li>
+<li>Reels</li>
+</ul>
+
+<textarea id="selfiePrompt" readonly>
+Natural selfie portrait, soft daylight, realistic smartphone photography, HDR.
+</textarea>
+
+<button class="copy-btn" data-copy="selfiePrompt">
+📋 Copy AI Prompt
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+/* =========================================================
+ MODULE 06 CAMERA ANGLE LIBRARY
+========================================================= */
+
+.angle-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:24px;
+margin-top:30px;
+}
+
+.angle-card{
+background:#151515;
+border-radius:22px;
+overflow:hidden;
+border:1px solid rgba(255,255,255,.08);
+transition:.35s;
+}
+
+.angle-card:hover{
+transform:translateY(-8px);
+border-color:#00EAFF;
+box-shadow:0 15px 30px rgba(0,234,255,.18);
+}
+
+.angle-card img{
+width:100%;
+aspect-ratio:4/5;
+object-fit:cover;
+display:block;
+}
+
+.angle-content{
+padding:20px;
+}
+
+.angle-tag{
+display:inline-block;
+padding:6px 14px;
+border-radius:20px;
+background:#00EAFF22;
+color:#00EAFF;
+font-size:12px;
+font-weight:700;
+margin-bottom:12px;
+}
+
+.angle-list{
+padding-left:18px;
+margin:14px 0;
+color:#9FE7FF;
+}
+
+.angle-list li{
+margin-bottom:6px;
+}
+
+.angle-content textarea{
+width:100%;
+height:95px;
+background:#0B0B0B;
+color:#FFFFFF;
+border:none;
+border-radius:12px;
+padding:12px;
+resize:none;
+margin:15px 0;
+font-size:13px;
+}
+
+<!-- =========================================================
+MGS AI ACADEMY — CAMERA SHOT SIZE ENCYCLOPEDIA
+MODULE 06 — PART 2A
+Version : Enterprise v2.0
+========================================================= -->
+
+<section class="mgs-section" id="camera-shot-size">
+
+  <div class="mgs-heading">
+    <span class="heading-badge">CAMERA SHOT SIZE ENCYCLOPEDIA</span>
+
+    <h2 class="section-title">
+      🎬 Camera Shot Sizes — Professional Photography & Video Guide
+    </h2>
+
+    <p class="section-sub">
+      Learn every professional shot size with AI prompt, video prompt, lens guide and best use.
+    </p>
+  </div>
+
+  <div class="shot-grid">
+
+    <!-- Extreme Close Up -->
+    <article class="shot-card">
+      <img src="SHOT_EXTREME_CLOSE_UP.webp" alt="Extreme Close Up">
+
+      <div class="shot-content">
+
+        <span class="shot-tag">ECU • Detail Shot</span>
+
+        <h3>🔍 Extreme Close Up (ECU)</h3>
+
+        <p>Shows a tiny detail like eyes, lips, jewelry or watch.</p>
+
+        <ul class="shot-list">
+          <li>Eyes</li>
+          <li>Jewelry</li>
+          <li>Ring Ceremony</li>
+          <li>Beauty Products</li>
+        </ul>
+
+        <h4>📷 Best Lens</h4>
+        <p>100mm Macro • 105mm Macro</p>
+
+        <textarea id="ecuPrompt" readonly>Extreme close up shot of human eye, macro photography, realistic iris details, HDR lighting, ultra HD.</textarea>
+
+        <button class="copy-btn" data-copy="ecuPrompt">📋 Copy Prompt</button>
+
+      </div>
+    </article>
+
+    <!-- Close Up -->
+    <article class="shot-card">
+      <img src="SHOT_CLOSE_UP.webp" alt="Close Up">
+
+      <div class="shot-content">
+
+        <span class="shot-tag">CU • Face Shot</span>
+
+        <h3>😊 Close Up (CU)</h3>
+
+        <p>Shows face clearly with emotional expressions.</p>
+
+        <ul class="shot-list">
+          <li>Portrait</li>
+          <li>Beauty</li>
+          <li>Thumbnail</li>
+        </ul>
+
+        <h4>📷 Best Lens</h4>
+        <p>85mm Portrait Lens</p>
+
+        <textarea id="cuPrompt" readonly>Close-up portrait of an Indian woman, golden hour lighting, shallow depth of field, cinematic photography, ultra realistic.</textarea>
+
+        <button class="copy-btn" data-copy="cuPrompt">📋 Copy Prompt</button>
+
+      </div>
+    </article>
+
+    <!-- Medium Close Up -->
+    <article class="shot-card">
+      <img src="SHOT_MEDIUM_CLOSE_UP.webp" alt="Medium Close Up">
+
+      <div class="shot-content">
+
+        <span class="shot-tag">MCU • Head & Shoulders</span>
+
+        <h3>🎤 Medium Close Up</h3>
+
+        <p>Frames head and shoulders. Best for interviews and tutorials.</p>
+
+        <ul class="shot-list">
+          <li>YouTube Tutorials</li>
+          <li>Interview</li>
+          <li>Podcast</li>
+        </ul>
+
+        <textarea id="mcuPrompt" readonly>Medium close up portrait, eye level camera, softbox lighting, realistic skin tones, DSLR photography.</textarea>
+
+        <button class="copy-btn" data-copy="mcuPrompt">📋 Copy Prompt</button>
+
+      </div>
+    </article>
+
+    <!-- Medium Shot -->
+    <article class="shot-card">
+      <img src="SHOT_MEDIUM.webp" alt="Medium Shot">
+
+      <div class="shot-content">
+
+        <span class="shot-tag">MS • Waist Up</span>
+
+        <h3>📸 Medium Shot</h3>
+
+        <p>Shows subject from waist upward.</p>
+
+        <ul class="shot-list">
+          <li>Wedding Couple</li>
+          <li>Fashion</li>
+          <li>Explainer Video</li>
+        </ul>
+
+        <textarea id="msPrompt" readonly>Medium shot portrait, Indian wedding couple, warm cinematic lighting, realistic colors, 50mm lens.</textarea>
+
+        <button class="copy-btn" data-copy="msPrompt">📋 Copy Prompt</button>
+
+      </div>
+    </article>
+
+    <!-- Cowboy Shot -->
+    <article class="shot-card">
+      <img src="SHOT_COWBOY.webp" alt="Cowboy Shot">
+
+      <div class="shot-content">
+
+        <span class="shot-tag">Cowboy Shot</span>
+
+        <h3>🤠 Cowboy Shot</h3>
+
+        <p>Frames subject from thighs upward.</p>
+
+        <ul class="shot-list">
+          <li>Action Hero</li>
+          <li>Fashion Shoot</li>
+          <li>Movie Poster</li>
+        </ul>
+
+        <textarea id="cowboyPrompt" readonly>Cowboy shot, cinematic hero standing pose, dramatic lighting, teal orange color grading, ultra realistic.</textarea>
+
+        <button class="copy-btn" data-copy="cowboyPrompt">📋 Copy Prompt</button>
+
+      </div>
+    </article>
+
+    <!-- Medium Long Shot -->
+    <article class="shot-card">
+      <img src="SHOT_MEDIUM_LONG.webp" alt="Medium Long Shot">
+
+      <div class="shot-content">
+
+        <span class="shot-tag">MLS • Knee Up</span>
+
+        <h3>🚶 Medium Long Shot</h3>
+
+        <p>Shows subject from knees upward.</p>
+
+        <ul class="shot-list">
+          <li>Walking Portrait</li>
+          <li>Wedding Entry</li>
+          <li>Travel Reel</li>
+        </ul>
+
+        <textarea id="mlsPrompt" readonly>Medium long shot of Indian bride walking, golden hour, cinematic lighting, realistic motion blur.</textarea>
+
+        <button class="copy-btn" data-copy="mlsPrompt">📋 Copy Prompt</button>
+
+      </div>
+    </article>
+
+    <!-- Long Shot -->
+    <article class="shot-card">
+      <img src="SHOT_LONG.webp" alt="Long Shot">
+
+      <div class="shot-content">
+
+        <span class="shot-tag">LS • Full Body</span>
+
+        <h3>🧍 Long Shot</h3>
+
+        <p>Full body visible including surrounding environment.</p>
+
+        <ul class="shot-list">
+          <li>Wedding Portrait</li>
+          <li>Fashion</li>
+          <li>Travel Photography</li>
+        </ul>
+
+        <textarea id="lsPrompt" readonly>Full body portrait in beautiful mountain landscape, cinematic HDR, realistic photography.</textarea>
+
+        <button class="copy-btn" data-copy="lsPrompt">📋 Copy Prompt</button>
+
+      </div>
+    </article>
+
+    <!-- Extreme Long Shot -->
+    <article class="shot-card">
+      <img src="SHOT_EXTREME_LONG.webp" alt="Extreme Long Shot">
+
+      <div class="shot-content">
+
+        <span class="shot-tag">ELS • Environment Shot</span>
+
+        <h3>🌄 Extreme Long Shot</h3>
+
+        <p>Subject appears very small inside a huge environment.</p>
+
+        <ul class="shot-list">
+          <li>Drone Landscape</li>
+          <li>Temple Reveal</li>
+          <li>Nature</li>
+        </ul>
+
+        <textarea id="elsPrompt" readonly>Extreme long shot of temple on mountain during sunrise, aerial cinematic photography, HDR.</textarea>
+
+        <button class="copy-btn" data-copy="elsPrompt">📋 Copy Prompt</button>
+
+      </div>
+    </article>
+
+    <!-- Establishing Shot -->
+    <article class="shot-card">
+      <img src="SHOT_ESTABLISHING.webp" alt="Establishing Shot">
+
+      <div class="shot-content">
+
+        <span class="shot-tag">Scene Intro</span>
+
+        <h3>🏞 Establishing Shot</h3>
+
+        <p>Introduces location before story begins.</p>
+
+        <ul class="shot-list">
+          <li>Village</li>
+          <li>Temple</li>
+          <li>City</li>
+          <li>Wedding Venue</li>
+        </ul>
+
+        <textarea id="estPrompt" readonly>Wide establishing shot of luxury wedding venue, sunset sky, cinematic aerial view, ultra HD.</textarea>
+
+        <button class="copy-btn" data-copy="estPrompt">📋 Copy Prompt</button>
+
+      </div>
+    </article>
+
+  </div>
+
+</section>
+
+/* =========================================================
+MGS CAMERA SHOT SIZE LIBRARY
+========================================================= */
+
+.shot-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+gap:24px;
+margin-top:28px;
+}
+
+.shot-card{
+background:#161616;
+border:1px solid rgba(255,255,255,.08);
+border-radius:22px;
+overflow:hidden;
+transition:.35s;
+}
+
+.shot-card:hover{
+transform:translateY(-8px);
+border-color:#00EAFF;
+box-shadow:0 18px 35px rgba(0,234,255,.16);
+}
+
+.shot-card img{
+width:100%;
+aspect-ratio:4/5;
+object-fit:cover;
+display:block;
+background:#111;
+}
+
+.shot-content{
+padding:20px;
+}
+
+.shot-tag{
+display:inline-block;
+padding:6px 14px;
+border-radius:999px;
+background:#00EAFF22;
+color:#00EAFF;
+font-size:12px;
+font-weight:700;
+margin-bottom:12px;
+}
+
+.shot-list{
+margin:14px 0;
+padding-left:18px;
+color:#AEEFFF;
+}
+
+.shot-list li{
+margin-bottom:6px;
+}
+
+.shot-content textarea{
+width:100%;
+height:110px;
+padding:12px;
+margin:14px 0;
+background:#0F0F0F;
+color:#FFF;
+border:none;
+border-radius:12px;
+resize:none;
+font-size:13px;
+line-height:1.5;
+}
+
+<!-- =========================================================
+MGS AI ACADEMY — CAMERA SHOT SIZE ENCYCLOPEDIA
+MODULE 06 PART 2B
+========================================================= -->
+
+<section class="mgs-section" id="camera-shot-size-part2b">
+
+<div class="mgs-heading">
+
+<span class="heading-badge">ADVANCED SHOT SIZES</span>
+
+<h2 class="section-title">
+🎥 Advanced Camera Shot Sizes (Part 2B)
+</h2>
+
+<p class="section-sub">
+Professional filmmaking and AI photography framing guide.
+</p>
+
+</div>
+
+<div class="shot-grid">
+
+<!-- Wide Shot -->
+
+<article class="shot-card">
+
+<img src="SHOT_WIDE.webp" alt="Wide Shot">
+
+<div class="shot-content">
+
+<span class="shot-tag">WS • Environment + Subject</span>
+
+<h3>🌍 Wide Shot</h3>
+
+<p>Shows subject along with large surroundings.</p>
+
+<ul class="shot-list">
+
+<li>Landscape Portrait</li>
+
+<li>Travel Photography</li>
+
+<li>Wedding Venue</li>
+
+<li>Architecture</li>
+
+</ul>
+
+<h4>📷 Best Lens</h4>
+
+<p>24mm • 28mm • 35mm</p>
+
+<textarea id="widePrompt" readonly>Wide cinematic shot of a traveler standing on mountain cliff, sunrise lighting, realistic HDR photography, 24mm lens.</textarea>
+
+<button class="copy-btn" data-copy="widePrompt">
+📋 Copy Prompt
+</button>
+
+</div>
+
+</article>
+
+<!-- Single Shot -->
+
+<article class="shot-card">
+
+<img src="SHOT_SINGLE.webp" alt="Single Shot">
+
+<div class="shot-content">
+
+<span class="shot-tag">Dialogue Shot</span>
+
+<h3>🧍 Single Shot</h3>
+
+<p>Frames only one person during dialogue or presentation.</p>
+
+<ul class="shot-list">
+
+<li>Interview</li>
+
+<li>YouTube</li>
+
+<li>Podcast</li>
+
+<li>Speech</li>
+
+</ul>
+
+<textarea id="singlePrompt" readonly>Single shot portrait of a professional presenter speaking to camera, studio lighting, realistic DSLR photography.</textarea>
+
+<button class="copy-btn" data-copy="singlePrompt">
+📋 Copy Prompt
+</button>
+
+</div>
+
+</article>
+
+<!-- Two Shot -->
+
+<article class="shot-card">
+
+<img src="SHOT_TWO.webp" alt="Two Shot">
+
+<div class="shot-content">
+
+<span class="shot-tag">Conversation Shot</span>
+
+<h3>👫 Two Shot</h3>
+
+<p>Frames two subjects together.</p>
+
+<ul class="shot-list">
+
+<li>Wedding Couple</li>
+
+<li>Friends</li>
+
+<li>Conversation</li>
+
+</ul>
+
+<textarea id="twoPrompt" readonly>Two shot of Indian wedding couple smiling together, golden hour lighting, cinematic romantic photography.</textarea>
+
+<button class="copy-btn" data-copy="twoPrompt">
+📋 Copy Prompt
+</button>
+
+</div>
+
+</article>
+
+<!-- Three Shot -->
+
+<article class="shot-card">
+
+<img src="SHOT_THREE.webp" alt="Three Shot">
+
+<div class="shot-content">
+
+<span class="shot-tag">Three Character Frame</span>
+
+<h3>👨‍👩‍👧 Three Shot</h3>
+
+<p>Frames three people equally.</p>
+
+<ul class="shot-list">
+
+<li>Family Portrait</li>
+
+<li>Wedding Friends</li>
+
+<li>Podcast Panel</li>
+
+</ul>
+
+<textarea id="threePrompt" readonly>Three shot of family standing together, warm sunset light, realistic photography, cinematic composition.</textarea>
+
+<button class="copy-btn" data-copy="threePrompt">
+📋 Copy Prompt
+</button>
+
+</div>
+
+</article>
+
+<!-- Group Shot -->
+
+<article class="shot-card">
+
+<img src="SHOT_GROUP.webp" alt="Group Shot">
+
+<div class="shot-content">
+
+<span class="shot-tag">Wedding / Event</span>
+
+<h3>👨‍👩‍👧‍👦 Group Shot</h3>
+
+<p>Frames an entire group of people.</p>
+
+<ul class="shot-list">
+
+<li>Wedding Family</li>
+
+<li>Festival</li>
+
+<li>School</li>
+
+<li>Corporate Team</li>
+
+</ul>
+
+<textarea id="groupPrompt" readonly>Large family wedding group portrait, symmetrical composition, soft daylight, realistic DSLR photography.</textarea>
+
+<button class="copy-btn" data-copy="groupPrompt">
+📋 Copy Prompt
+</button>
+
+</div>
+
+</article>
+
+<!-- POV Shot -->
+
+<article class="shot-card">
+
+<img src="SHOT_POV.webp" alt="POV Shot">
+
+<div class="shot-content">
+
+<span class="shot-tag">First Person Camera</span>
+
+<h3>🎮 POV Shot</h3>
+
+<p>Shows exactly what viewer sees.</p>
+
+<ul class="shot-list">
+
+<li>Travel Reel</li>
+
+<li>Bike Ride</li>
+
+<li>Gaming</li>
+
+<li>Adventure</li>
+
+</ul>
+
+<textarea id="povPrompt" readonly>POV shot walking through a forest path, handheld camera movement, cinematic lighting, realistic 4K.</textarea>
+
+<button class="copy-btn" data-copy="povPrompt">
+📋 Copy Prompt
+</button>
+
+</div>
+
+</article>
+
+<!-- Insert Shot -->
+
+<article class="shot-card">
+
+<img src="SHOT_INSERT.webp" alt="Insert Shot">
+
+<div class="shot-content">
+
+<span class="shot-tag">Object Focus</span>
+
+<h3>💍 Insert Shot</h3>
+
+<p>Highlights a small important object.</p>
+
+<ul class="shot-list">
+
+<li>Ring</li>
+
+<li>Watch</li>
+
+<li>Phone</li>
+
+<li>Invitation Card</li>
+
+</ul>
+
+<textarea id="insertPrompt" readonly>Insert shot of wedding ring on flower petals, macro photography, soft sunlight, realistic HDR.</textarea>
+
+<button class="copy-btn" data-copy="insertPrompt">
+📋 Copy Prompt
+</button>
+
+</div>
+
+</article>
+
+<!-- Cutaway Shot -->
+
+<article class="shot-card">
+
+<img src="SHOT_CUTAWAY.webp" alt="Cutaway Shot">
+
+<div class="shot-content">
+
+<span class="shot-tag">Reaction Shot</span>
+
+<h3>🎞 Cutaway Shot</h3>
+
+<p>Temporarily cuts away from the main subject.</p>
+
+<ul class="shot-list">
+
+<li>Reaction</li>
+
+<li>Decoration</li>
+
+<li>Food</li>
+
+<li>Audience</li>
+
+</ul>
+
+<textarea id="cutawayPrompt" readonly>Cinematic cutaway shot of wedding decorations, shallow depth of field, realistic lighting.</textarea>
+
+<button class="copy-btn" data-copy="cutawayPrompt">
+📋 Copy Prompt
+</button>
+
+</div>
+
+</article>
+
+<!-- Drone Shot -->
+
+<article class="shot-card">
+
+<img src="SHOT_DRONE.webp" alt="Drone Shot">
+
+<div class="shot-content">
+
+<span class="shot-tag">Aerial Cinematic</span>
+
+<h3>🚁 Drone Shot</h3>
+
+<p>Aerial top or moving cinematic perspective.</p>
+
+<ul class="shot-list">
+
+<li>Temple</li>
+
+<li>Village</li>
+
+<li>Wedding Venue</li>
+
+<li>Nature Landscape</li>
+
+</ul>
+
+<h4>📷 Best Lens Equivalent</h4>
+
+<p>16–24mm Wide</p>
+
+<textarea id="dronePrompt" readonly>Drone aerial cinematic shot of Indian temple at sunrise, volumetric light rays, HDR landscape, ultra realistic.</textarea>
+
+<button class="copy-btn" data-copy="dronePrompt">
+📋 Copy Prompt
+</button>
+
+</div>
+
+</article>
+
+</div>
+
+</section>
+
+/* =========================================================
+SHOT SIZE INFO TABLE
+========================================================= */
+
+.shot-info{
+margin-top:18px;
+padding:14px;
+border-radius:14px;
+background:#111;
+border:1px solid rgba(255,255,255,.06);
+}
+
+.shot-info h5{
+color:#00EAFF;
+margin:0 0 10px;
+font-size:15px;
+}
+
+.shot-info ul{
+padding-left:18px;
+margin:0;
+}
+
+.shot-info li{
+margin-bottom:8px;
+font-size:13px;
+color:#DDD;
+}
+
+.shot-card h4{
+margin-top:18px;
+color:#FFD166;
+font-size:15px;
+}
+
+.shot-card p{
+color:#D8D8D8;
+line-height:1.6;
+}
+
+<!-- =========================================================
+ MGS AI ACADEMY — CAMERA MOTION ENCYCLOPEDIA
+ MODULE 06 PART 3A
+ Version : Enterprise v2.0
+========================================================= -->
+
+<section class="mgs-section" id="camera-motion-library">
+
+<div class="mgs-heading">
+
+<span class="heading-badge">CAMERA MOTION ENCYCLOPEDIA</span>
+
+<h2 class="section-title">
+🎥 Camera Movements Masterclass (Photography + AI Video)
+</h2>
+
+<p class="section-sub">
+Learn cinematic camera movements used in filmmaking, reels and AI video generation.
+</p>
+
+</div>
+
+<div class="motion-grid">
+
+<!-- 1 Dolly In -->
+
+<article class="motion-card">
+
+<img src="MOTION_DOLLY_IN.webp" alt="Dolly In Camera Movement">
+
+<div class="motion-content">
+
+<span class="motion-tag">Cinematic Push</span>
+
+<h3>🎯 Dolly In</h3>
+
+<p>Camera physically moves toward the subject.</p>
+
+<div class="motion-use">
+
+<h4>Best Use</h4>
+
+<ul>
+<li>Emotional close-up</li>
+<li>Wedding couple reveal</li>
+<li>Hero introduction</li>
+</ul>
+
+</div>
+
+<h4>AI Video Prompt</h4>
+
+<textarea id="dollyInPrompt" readonly>Dolly in camera movement toward Indian bride, cinematic golden hour lighting, shallow depth of field, realistic motion, 4K.</textarea>
+
+<button class="copy-btn" data-copy="dollyInPrompt">📋 Copy Prompt</button>
+
+</div>
+
+</article>
+
+<!-- 2 Dolly Out -->
+
+<article class="motion-card">
+
+<img src="MOTION_DOLLY_OUT.webp" alt="Dolly Out">
+
+<div class="motion-content">
+
+<span class="motion-tag">Scene Reveal</span>
+
+<h3>🎬 Dolly Out</h3>
+
+<p>Camera moves backward revealing surroundings.</p>
+
+<div class="motion-use">
+
+<h4>Best Use</h4>
+
+<ul>
+<li>Temple reveal</li>
+<li>Landscape reveal</li>
+<li>Wedding venue</li>
+</ul>
+
+</div>
+
+<textarea id="dollyOutPrompt" readonly>Dolly out from couple to reveal luxury wedding venue, cinematic sunset lighting, HDR landscape, 4K.</textarea>
+
+<button class="copy-btn" data-copy="dollyOutPrompt">📋 Copy Prompt</button>
+
+</div>
+
+</article>
+
+<!-- 3 Push In -->
+
+<article class="motion-card">
+
+<img src="MOTION_PUSH_IN.webp" alt="Push In Camera">
+
+<div class="motion-content">
+
+<span class="motion-tag">Emotional Focus</span>
+
+<h3>❤️ Push In</h3>
+
+<p>Slow cinematic zoom-like movement toward subject.</p>
+
+<div class="motion-use">
+
+<h4>Best Use</h4>
+
+<ul>
+<li>Portrait reels</li>
+<li>Dialogue</li>
+<li>Emotional storytelling</li>
+</ul>
+
+</div>
+
+<textarea id="pushPrompt" readonly>Slow push in camera movement on emotional portrait, cinematic lighting, realistic depth of field, 4K HDR.</textarea>
+
+<button class="copy-btn" data-copy="pushPrompt">📋 Copy Prompt</button>
+
+</div>
+
+</article>
+
+<!-- 4 Pull Out -->
+
+<article class="motion-card">
+
+<img src="MOTION_PULL_OUT.webp" alt="Pull Out">
+
+<div class="motion-content">
+
+<span class="motion-tag">Story Expansion</span>
+
+<h3>🌄 Pull Out</h3>
+
+<p>Camera slowly moves away from subject.</p>
+
+<div class="motion-use">
+
+<h4>Best Use</h4>
+
+<ul>
+<li>Ending scene</li>
+<li>Landscape</li>
+<li>Travel video</li>
+</ul>
+
+</div>
+
+<textarea id="pullPrompt" readonly>Slow pull out camera movement from traveler standing on mountain cliff, sunrise HDR cinematic landscape.</textarea>
+
+<button class="copy-btn" data-copy="pullPrompt">📋 Copy Prompt</button>
+
+</div>
+
+</article>
+
+<!-- 5 Pan Left -->
+
+<article class="motion-card">
+
+<img src="MOTION_PAN_LEFT.webp" alt="Pan Left">
+
+<div class="motion-content">
+
+<span class="motion-tag">Horizontal Movement</span>
+
+<h3>⬅ Pan Left</h3>
+
+<p>Camera rotates horizontally toward left.</p>
+
+<div class="motion-use">
+
+<h4>Best Use</h4>
+
+<ul>
+<li>Landscape</li>
+<li>Wedding Decoration</li>
+<li>Architecture</li>
+</ul>
+
+</div>
+
+<textarea id="panLeftPrompt" readonly>Pan left cinematic camera movement across beautiful wedding decorations, realistic lighting, HDR.</textarea>
+
+<button class="copy-btn" data-copy="panLeftPrompt">📋 Copy Prompt</button>
+
+</div>
+
+</article>
+
+<!-- 6 Pan Right -->
+
+<article class="motion-card">
+
+<img src="MOTION_PAN_RIGHT.webp" alt="Pan Right">
+
+<div class="motion-content">
+
+<span class="motion-tag">Reveal Motion</span>
+
+<h3>➡ Pan Right</h3>
+
+<p>Camera rotates horizontally toward right.</p>
+
+<div class="motion-use">
+
+<h4>Best Use</h4>
+
+<ul>
+<li>Landscape reveal</li>
+<li>Temple architecture</li>
+<li>City skyline</li>
+</ul>
+
+</div>
+
+<textarea id="panRightPrompt" readonly>Pan right cinematic camera movement revealing Indian temple architecture, sunrise lighting, HDR.</textarea>
+
+<button class="copy-btn" data-copy="panRightPrompt">📋 Copy Prompt</button>
+
+</div>
+
+</article>
+
+<!-- 7 Tilt Up -->
+
+<article class="motion-card">
+
+<img src="MOTION_TILT_UP.webp" alt="Tilt Up">
+
+<div class="motion-content">
+
+<span class="motion-tag">Vertical Reveal</span>
+
+<h3>⬆ Tilt Up</h3>
+
+<p>Camera rotates upward.</p>
+
+<div class="motion-use">
+
+<h4>Best Use</h4>
+
+<ul>
+<li>Temple reveal</li>
+<li>Tall building</li>
+<li>Hero introduction</li>
+</ul>
+
+</div>
+
+<textarea id="tiltUpPrompt" readonly>Tilt up cinematic movement revealing giant temple, dramatic sky, volumetric light, HDR 4K.</textarea>
+
+<button class="copy-btn" data-copy="tiltUpPrompt">📋 Copy Prompt</button>
+
+</div>
+
+</article>
+
+<!-- 8 Tilt Down -->
+
+<article class="motion-card">
+
+<img src="MOTION_TILT_DOWN.webp" alt="Tilt Down">
+
+<div class="motion-content">
+
+<span class="motion-tag">Top Reveal</span>
+
+<h3>⬇ Tilt Down</h3>
+
+<p>Camera rotates downward from sky or subject.</p>
+
+<div class="motion-use">
+
+<h4>Best Use</h4>
+
+<ul>
+<li>Drone reveal</li>
+<li>Food photography</li>
+<li>Street view</li>
+</ul>
+
+</div>
+
+<textarea id="tiltDownPrompt" readonly>Tilt down cinematic camera movement revealing colorful street market from rooftop, HDR realistic video.</textarea>
+
+<button class="copy-btn" data-copy="tiltDownPrompt">📋 Copy Prompt</button>
+
+</div>
+
+</article>
+
+<!-- 9 Zoom In -->
+
+<article class="motion-card">
+
+<img src="MOTION_ZOOM_IN.webp" alt="Zoom In">
+
+<div class="motion-content">
+
+<span class="motion-tag">Lens Zoom</span>
+
+<h3>🔎 Zoom In</h3>
+
+<p>Lens zooms closer without camera movement.</p>
+
+<div class="motion-use">
+
+<h4>Best Use</h4>
+
+<ul>
+<li>Eyes</li>
+<li>Jewelry</li>
+<li>Product video</li>
+</ul>
+
+</div>
+
+<textarea id="zoomInPrompt" readonly>Zoom in on diamond ring, macro cinematic lighting, shallow depth of field, realistic HDR video.</textarea>
+
+<button class="copy-btn" data-copy="zoomInPrompt">📋 Copy Prompt</button>
+
+</div>
+
+</article>
+
+<!-- 10 Zoom Out -->
+
+<article class="motion-card">
+
+<img src="MOTION_ZOOM_OUT.webp" alt="Zoom Out">
+
+<div class="motion-content">
+
+<span class="motion-tag">Scene Expansion</span>
+
+<h3>🔍 Zoom Out</h3>
+
+<p>Lens zooms away revealing bigger frame.</p>
+
+<div class="motion-use">
+
+<h4>Best Use</h4>
+
+<ul>
+<li>Wedding venue</li>
+<li>Landscape</li>
+<li>Festival</li>
+</ul>
+
+</div>
+
+<textarea id="zoomOutPrompt" readonly>Zoom out cinematic shot revealing grand wedding venue decorated with lights, HDR realistic video.</textarea>
+
+<button class="copy-btn" data-copy="zoomOutPrompt">📋 Copy Prompt</button>
+
+</div>
+
+</article>
+
+</div>
+
+</section>
+
+/* =========================================================
+MGS CAMERA MOTION ENCYCLOPEDIA
+========================================================= */
+
+.motion-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(330px,1fr));
+gap:24px;
+margin-top:30px;
+}
+
+.motion-card{
+background:#161616;
+border-radius:22px;
+overflow:hidden;
+border:1px solid rgba(255,255,255,.08);
+transition:.35s;
+}
+
+.motion-card:hover{
+transform:translateY(-8px);
+border-color:#00EAFF;
+box-shadow:0 18px 35px rgba(0,234,255,.18);
+}
+
+.motion-card img{
+width:100%;
+aspect-ratio:16/10;
+object-fit:cover;
+display:block;
+background:#101010;
+}
+
+.motion-content{
+padding:20px;
+}
+
+.motion-tag{
+display:inline-block;
+padding:6px 14px;
+border-radius:999px;
+background:#00EAFF22;
+color:#00EAFF;
+font-size:12px;
+font-weight:700;
+margin-bottom:12px;
+}
+
+.motion-use{
+background:#111;
+border-left:4px solid #00EAFF;
+padding:12px 14px;
+margin:15px 0;
+border-radius:12px;
+}
+
+.motion-use h4{
+margin:0 0 8px;
+color:#00EAFF;
+font-size:14px;
+}
+
+.motion-use ul{
+padding-left:18px;
+margin:0;
+}
+
+.motion-use li{
+margin-bottom:6px;
+color:#DDD;
+}
+
+.motion-content textarea{
+width:100%;
+height:120px;
+padding:12px;
+background:#0C0C0C;
+border:none;
+border-radius:12px;
+resize:none;
+color:#FFF;
+font-size:13px;
+margin-top:12px;
+}
+
+<!-- =========================================================
+CAMERA MOTION PART 3B
+========================================================= -->
+
+<section class="mgs-section" id="camera-motion-part3b">
+
+<div class="mgs-heading">
+
+<span class="heading-badge">ADVANCED CAMERA MOVEMENTS</span>
+
+<h2 class="section-title">
+🚀 Advanced Camera Motions (Part 3B)
+</h2>
+
+<p class="section-sub">
+Professional filmmaking camera movement encyclopedia for AI Video.
+</p>
+
+</div>
+
+<div class="motion-grid">
+
+<!-- Orbit 180 -->
+
+<article class="motion-card">
+
+<img src="MOTION_ORBIT_180.webp" alt="Orbit 180 Camera Movement">
+
+<div class="motion-content">
+
+<span class="motion-tag">Cinematic Orbit</span>
+
+<h3>🌀 Orbit 180°</h3>
+
+<p>Camera circles halfway around the subject creating dramatic cinematic motion.</p>
+
+<div class="motion-use">
+
+<h4>Best Use</h4>
+
+<ul>
+
+<li>Wedding Couple</li>
+
+<li>Hero Portrait</li>
+
+<li>Dance Video</li>
+
+</ul>
+
+</div>
+
+<textarea id="orbit180Prompt" readonly>Orbit 180 degree camera movement around Indian wedding couple, golden hour lighting, cinematic romantic film, 4K HDR.</textarea>
+
+<button class="copy-btn" data-copy="orbit180Prompt">📋 Copy Prompt</button>
+
+</div>
+
+</article>
+
+<!-- Orbit 360 -->
+
+<article class="motion-card">
+
+<img src="MOTION_ORBIT_360.webp" alt="Orbit 360 Camera Movement">
+
+<div class="motion-content">
+
+<span class="motion-tag">360 Reveal</span>
+
+<h3>🌐 Orbit 360°</h3>
+
+<p>Full circular camera movement around subject.</p>
+
+<div class="motion-use">
+
+<h4>Best Use</h4>
+
+<ul>
+
+<li>Fashion Reel</li>
+
+<li>Wedding Entry</li>
+
+<li>Temple Statue</li>
+
+</ul>
+
+</div>
+
+<textarea id="orbit360Prompt" readonly>360 degree orbit around Indian bride in traditional dress, cinematic volumetric lighting, realistic motion, 4K.</textarea>
+
+<button class="copy-btn" data-copy="orbit360Prompt">📋 Copy Prompt</button>
+
+</div>
+
+</article>
+
+<!-- Crane Up -->
+
+<article class="motion-card">
+
+<img src="MOTION_CRANE_UP.webp" alt="Crane Up Camera">
+
+<div class="motion-content">
+
+<span class="motion-tag">Vertical Reveal</span>
+
+<h3>🏗 Crane Up</h3>
+
+<p>Camera rises vertically revealing surroundings.</p>
+
+<textarea id="craneUpPrompt" readonly>Crane up cinematic reveal of ancient Indian temple at sunrise, HDR landscape, drone-style movement, 4K.</textarea>
+
+<button class="copy-btn" data-copy="craneUpPrompt">📋 Copy Prompt</button>
+
+</div>
+
+</article>
+
+<!-- Crane Down -->
+
+<article class="motion-card">
+
+<img src="MOTION_CRANE_DOWN.webp" alt="Crane Down Camera">
+
+<div class="motion-content">
+
+<span class="motion-tag">Descending Reveal</span>
+
+<h3>⬇ Crane Down</h3>
+
+<p>Camera descends toward subject.</p>
+
+<textarea id="craneDownPrompt" readonly>Crane down cinematic reveal from sky to wedding venue, golden lights, realistic HDR cinematic video.</textarea>
+
+<button class="copy-btn" data-copy="craneDownPrompt">📋 Copy Prompt</button>
+
+</div>
+
+</article>
+
+<!-- Tracking Shot -->
+
+<article class="motion-card">
+
+<img src="MOTION_TRACKING.webp" alt="Tracking Shot">
+
+<div class="motion-content">
+
+<span class="motion-tag">Follow Motion</span>
+
+<h3>🏃 Tracking Shot</h3>
+
+<p>Camera follows moving subject smoothly.</p>
+
+<textarea id="trackingPrompt" readonly>Tracking shot following bride walking through flower pathway, cinematic gimbal motion, realistic lighting, 4K.</textarea>
+
+<button class="copy-btn" data-copy="trackingPrompt">📋 Copy Prompt</button>
+
+</div>
+
+</article>
+
+<!-- Truck Left -->
+
+<article class="motion-card">
+
+<img src="MOTION_TRUCK_LEFT.webp" alt="Truck Left">
+
+<div class="motion-content">
+
+<span class="motion-tag">Side Motion</span>
+
+<h3>⬅ Truck Left</h3>
+
+<p>Camera moves sideways left keeping subject framed.</p>
+
+<textarea id="truckLeftPrompt" readonly>Truck left camera movement following fashion model, soft daylight, realistic cinematic video.</textarea>
+
+<button class="copy-btn" data-copy="truckLeftPrompt">📋 Copy Prompt</button>
+
+</div>
+
+</article>
+
+<!-- Truck Right -->
+
+<article class="motion-card">
+
+<img src="MOTION_TRUCK_RIGHT.webp" alt="Truck Right">
+
+<div class="motion-content">
+
+<span class="motion-tag">Side Reveal</span>
+
+<h3>➡ Truck Right</h3>
+
+<p>Sideways movement toward right.</p>
+
+<textarea id="truckRightPrompt" readonly>Truck right cinematic movement revealing wedding decorations and couple, HDR lighting.</textarea>
+
+<button class="copy-btn" data-copy="truckRightPrompt">📋 Copy Prompt</button>
+
+</div>
+
+</article>
+
+<!-- Pedestal Up -->
+
+<article class="motion-card">
+
+<img src="MOTION_PEDESTAL_UP.webp" alt="Pedestal Up">
+
+<div class="motion-content">
+
+<span class="motion-tag">Vertical Lift</span>
+
+<h3>📈 Pedestal Up</h3>
+
+<p>Camera moves vertically upward without tilting.</p>
+
+<textarea id="pedestalUpPrompt" readonly>Pedestal up movement revealing traditional Indian bridal outfit, studio cinematic lighting.</textarea>
+
+<button class="copy-btn" data-copy="pedestalUpPrompt">📋 Copy Prompt</button>
+
+</div>
+
+</article>
+
+<!-- Pedestal Down -->
+
+<article class="motion-card">
+
+<img src="MOTION_PEDESTAL_DOWN.webp" alt="Pedestal Down">
+
+<div class="motion-content">
+
+<span class="motion-tag">Vertical Drop</span>
+
+<h3>📉 Pedestal Down</h3>
+
+<p>Camera moves vertically downward.</p>
+
+<textarea id="pedestalDownPrompt" readonly>Pedestal down cinematic movement revealing wedding shoes and dress details, shallow DOF.</textarea>
+
+<button class="copy-btn" data-copy="pedestalDownPrompt">📋 Copy Prompt</button>
+
+</div>
+
+</article>
+
+<!-- Handheld -->
+
+<article class="motion-card">
+
+<img src="MOTION_HANDHELD.webp" alt="Handheld Camera">
+
+<div class="motion-content">
+
+<span class="motion-tag">Documentary Style</span>
+
+<h3>📹 Handheld</h3>
+
+<p>Natural camera shake for realistic feeling.</p>
+
+<textarea id="handheldPrompt" readonly>Handheld documentary style walking through Indian street market, realistic camera shake, HDR 4K.</textarea>
+
+<button class="copy-btn" data-copy="handheldPrompt">📋 Copy Prompt</button>
+
+</div>
+
+</article>
+
+</div>
+
+</section>
+
+/* =========================================================
+ADVANCED CAMERA MOTION STYLES
+========================================================= */
+
+.motion-tip{
+margin-top:15px;
+padding:12px;
+background:#0F1115;
+border-left:4px solid #FFD166;
+border-radius:10px;
+font-size:13px;
+color:#DDD;
+}
+
+.motion-lens{
+display:flex;
+justify-content:space-between;
+margin-top:12px;
+padding-top:10px;
+border-top:1px solid rgba(255,255,255,.08);
+font-size:13px;
+color:#AAA;
+}
+
+.motion-lens span{
+color:#00EAFF;
+font-weight:600;
+}
+
+.motion-card:hover img{
+transform:scale(1.04);
+transition:.4s ease;
+}
+
+.motion-card img{
+transition:.4s ease;
+}
+
