@@ -2420,6 +2420,36 @@ transition:.4s ease;
 transition:.4s ease;
 }
 
+/* ===== DOWNLOADS SECTION ===== */
+.download-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:20px;
+  margin-top:30px;
+}
+.download-card{
+  background:#161616;
+  border-radius:18px;
+  border:1px solid rgba(255,255,255,.08);
+  padding:24px;
+  transition:transform .3s,box-shadow .3s;
+}
+.download-card:hover{
+  transform:translateY(-4px);
+  box-shadow:0 12px 32px rgba(0,234,255,.12);
+}
+.download-card h3{
+  margin-bottom:10px;
+  color:#00EAFF;
+  font-size:18px;
+}
+.download-card p{
+  margin-bottom:16px;
+  color:#d4d4d4;
+  font-size:14px;
+  line-height:1.7;
+}
+
 </style>
 
 <!--========================================================
@@ -5922,6 +5952,47 @@ Luxury floral wedding invitation background, pastel flowers, golden ornaments, e
 
 </div>
 
+</section>
+
+<section class="mgs-section" id="downloads">
+  <div class="mgs-heading">
+    <span class="heading-badge">FREE DOWNLOADS</span>
+    <h2 class="section-title">⬇️ Cheat Sheets & Prompt Templates</h2>
+    <p class="section-sub">
+      Camera, Lighting, Composition आणि AI Prompts साठी printable PDF cheat sheets 
+      आणि ready-to-use templates इथून download करा.
+    </p>
+  </div>
+
+  <div class="download-grid">
+    <article class="download-card">
+      <h3>📸 Camera & Lighting Cheat Sheet</h3>
+      <p>Basic camera angles, shot sizes, lighting types आणि example prompts 
+      एकाच PDF मध्ये – Print करून ready reference म्हणून वापरा.</p>
+      <a class="mgs-btn btn-primary" href="#" target="_blank">⬇️ Download PDF</a>
+    </article>
+
+    <article class="download-card">
+      <h3>🤖 AI Prompt Starter Pack</h3>
+      <p>Portrait, Wedding, Product, Background साठी 20+ ready-to-use prompts 
+      – directly copy करून AI मध्ये paste करा.</p>
+      <a class="mgs-btn btn-outline" href="#" target="_blank">⬇️ Download .DOCX</a>
+    </article>
+
+    <article class="download-card">
+      <h3>🎥 Video AI Shot List</h3>
+      <p>Reels, Cinematic shots आणि Wedding video prompts साठी 
+      complete shot list + AI prompts एकाच sheet मध्ये.</p>
+      <a class="mgs-btn btn-outline" href="#" target="_blank">⬇️ Download Sheet</a>
+    </article>
+
+    <article class="download-card">
+      <h3>🎨 Midjourney Style Guide</h3>
+      <p>Midjourney साठी best style keywords, aspect ratios, 
+      version settings आणि negative prompts चा complete guide.</p>
+      <a class="mgs-btn btn-outline" href="#" target="_blank">⬇️ Download Guide</a>
+    </article>
+  </div>
 </section>
 
 <!-- =========================================================
