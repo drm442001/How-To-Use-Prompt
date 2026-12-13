@@ -2489,6 +2489,16 @@ transition:.4s ease;
   margin-bottom:10px;
 }
 
+.coming-soon-box{
+  background:#161616;
+  border:1px dashed rgba(0,234,255,.35);
+  border-radius:18px;
+  padding:26px;
+  text-align:center;
+  color:#d4d4d4;
+}
+.coming-soon-box h3{ color:#00EAFF; margin-bottom:8px; }
+
 </style>
 
 <!--========================================================
@@ -3321,11 +3331,14 @@ Move the slider to compare the original image with the AI generated professional
 <div class="ba-slider">
 
 <div class="ba-image before">
-<img src="YOUR_BEFORE_IMAGE.webp" alt="Before AI Editing">
+</div>
+
+<div class="coming-soon-box">
+  <h3>🚧 Before/After Coming Soon</h3>
+  <p>Before/After images लवकरच अपडेट होतील.</p>
 </div>
 
 <div class="ba-image after" id="afterImage">
-<img src="YOUR_AFTER_IMAGE.webp" alt="After AI Editing">
 </div>
 
 <input type="range" min="0" max="100" value="50" class="slider-range" id="beforeAfterRange">
